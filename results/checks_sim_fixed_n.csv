@@ -1,0 +1,53 @@
+simulation,setting,quantity,median,p5,p95
+c,n = 2,1/[n ln(n/(n-1))],0.7213,,
+c,n = 2,(n-1)/n,0.5,,
+c,"n = 2, 0.005 stops per min, b = 10-12.5 s",ordinary ratio,0.6982,0.6634,0.7461
+c,"n = 2, 0.005 stops per min, b = 10-12.5 s","weight 1/n, pairs of a run with itself left in",0.4978,0.473,0.5341
+c,"n = 2, 0.005 stops per min, b = 10-12.5 s",corrected ratio,0.996,0.9464,1.0688
+c,"n = 2, 0.005 stops per min, b = 10-12.5 s",rare-stop limit for this b,0.7209,,
+c,"n = 2, 0.005 stops per min, b = 10-30 s",ordinary ratio,0.7061,0.6757,0.7336
+c,"n = 2, 0.005 stops per min, b = 10-30 s","weight 1/n, pairs of a run with itself left in",0.4993,0.4785,0.5192
+c,"n = 2, 0.005 stops per min, b = 10-30 s",corrected ratio,0.9994,0.9577,1.0391
+c,"n = 2, 0.005 stops per min, b = 10-30 s",rare-stop limit for this b,0.7183,,
+c,"n = 2, 0.05 stops per min, b = 10-12.5 s",ordinary ratio,0.5565,0.5254,0.5838
+c,"n = 2, 0.05 stops per min, b = 10-12.5 s","weight 1/n, pairs of a run with itself left in",0.4992,0.4689,0.524
+c,"n = 2, 0.05 stops per min, b = 10-12.5 s",corrected ratio,1.0032,0.9422,1.0531
+c,n = 4,1/[n ln(n/(n-1))],0.869,,
+c,n = 4,(n-1)/n,0.75,,
+c,"n = 4, 0.005 stops per min, b = 10-12.5 s",ordinary ratio,0.8639,0.8203,0.9203
+c,"n = 4, 0.005 stops per min, b = 10-12.5 s","weight 1/n, pairs of a run with itself left in",0.7473,0.7104,0.7949
+c,"n = 4, 0.005 stops per min, b = 10-12.5 s",corrected ratio,0.9967,0.9474,1.0601
+c,"n = 4, 0.005 stops per min, b = 10-12.5 s",rare-stop limit for this b,0.8689,,
+c,"n = 4, 0.005 stops per min, b = 10-30 s",ordinary ratio,0.867,0.8317,0.9018
+c,"n = 4, 0.005 stops per min, b = 10-30 s","weight 1/n, pairs of a run with itself left in",0.7502,0.7203,0.78
+c,"n = 4, 0.005 stops per min, b = 10-30 s",corrected ratio,1.0007,0.9607,1.0405
+c,"n = 4, 0.005 stops per min, b = 10-30 s",rare-stop limit for this b,0.8685,,
+c,"n = 4, 0.05 stops per min, b = 10-12.5 s",ordinary ratio,0.847,0.7914,0.8883
+c,"n = 4, 0.05 stops per min, b = 10-12.5 s","weight 1/n, pairs of a run with itself left in",0.7478,0.7018,0.7853
+c,"n = 4, 0.05 stops per min, b = 10-12.5 s",corrected ratio,0.9994,0.938,1.0496
+c,n = 8,1/[n ln(n/(n-1))],0.9361,,
+c,n = 8,(n-1)/n,0.875,,
+c,"n = 8, 0.005 stops per min, b = 10-12.5 s",ordinary ratio,0.9362,0.8886,0.9874
+c,"n = 8, 0.005 stops per min, b = 10-12.5 s","weight 1/n, pairs of a run with itself left in",0.8758,0.8325,0.9243
+c,"n = 8, 0.005 stops per min, b = 10-12.5 s",corrected ratio,1.001,0.9516,1.0564
+c,"n = 8, 0.005 stops per min, b = 10-12.5 s",rare-stop limit for this b,0.9361,,
+c,"n = 8, 0.005 stops per min, b = 10-30 s",ordinary ratio,0.9327,0.8993,0.9689
+c,"n = 8, 0.005 stops per min, b = 10-30 s","weight 1/n, pairs of a run with itself left in",0.8727,0.8415,0.9079
+c,"n = 8, 0.005 stops per min, b = 10-30 s",corrected ratio,0.9976,0.9619,1.0378
+c,"n = 8, 0.005 stops per min, b = 10-30 s",rare-stop limit for this b,0.936,,
+c,"n = 8, 0.05 stops per min, b = 10-12.5 s",ordinary ratio,0.9245,0.8728,0.9748
+c,"n = 8, 0.05 stops per min, b = 10-12.5 s","weight 1/n, pairs of a run with itself left in",0.8732,0.8218,0.9212
+c,"n = 8, 0.05 stops per min, b = 10-12.5 s",corrected ratio,0.9991,0.9403,1.0541
+c,n = 16,1/[n ln(n/(n-1))],0.9684,,
+c,n = 16,(n-1)/n,0.9375,,
+c,"n = 16, 0.005 stops per min, b = 10-12.5 s",ordinary ratio,0.9634,0.9082,1.0198
+c,"n = 16, 0.005 stops per min, b = 10-12.5 s","weight 1/n, pairs of a run with itself left in",0.9335,0.8801,0.9874
+c,"n = 16, 0.005 stops per min, b = 10-12.5 s",corrected ratio,0.9958,0.9388,1.0533
+c,"n = 16, 0.005 stops per min, b = 10-12.5 s",rare-stop limit for this b,0.9684,,
+c,"n = 16, 0.005 stops per min, b = 10-30 s",ordinary ratio,0.9695,0.9268,1.0075
+c,"n = 16, 0.005 stops per min, b = 10-30 s","weight 1/n, pairs of a run with itself left in",0.9389,0.8983,0.9759
+c,"n = 16, 0.005 stops per min, b = 10-30 s",corrected ratio,1.0016,0.9583,1.0411
+c,"n = 16, 0.005 stops per min, b = 10-30 s",rare-stop limit for this b,0.9684,,
+c,"n = 16, 0.05 stops per min, b = 10-12.5 s",ordinary ratio,0.9628,0.9091,1.0131
+c,"n = 16, 0.05 stops per min, b = 10-12.5 s","weight 1/n, pairs of a run with itself left in",0.9362,0.8859,0.9857
+c,"n = 16, 0.05 stops per min, b = 10-12.5 s",corrected ratio,0.9992,0.9455,1.052

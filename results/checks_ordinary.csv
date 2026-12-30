@@ -1,0 +1,25 @@
+unit,alarm,how,ratio_ordinary,lo,hi,window_ordinary_s,window_lo,window_hi
+s_1,same,one bin of 20 s,4.6095,4.1754,5.1115,,,
+s_1,same,2.5-s bins summed,3.4771,3.0749,3.959,20.0,20.0,22.5
+s_1,other,one bin of 20 s,0.8329,0.6591,1.033,,,
+s_1,other,2.5-s bins summed,0.6847,0.528,0.8793,,,
+s_2,same,one bin of 20 s,4.6223,4.1096,5.2153,,,
+s_2,same,2.5-s bins summed,3.8596,3.3118,4.5226,35.0,25.0,37.5
+s_2,other,one bin of 20 s,0.7687,0.6588,0.8923,,,
+s_2,other,2.5-s bins summed,0.6124,0.5096,0.7244,,,
+s_3,same,one bin of 20 s,2.0477,1.6378,2.5918,,,
+s_3,same,2.5-s bins summed,1.362,1.0622,1.7989,15.0,12.5,17.5
+s_3,other,one bin of 20 s,0.4507,0.2804,0.6432,,,
+s_3,other,2.5-s bins summed,0.4023,0.2469,0.5819,,,
+s_4,same,one bin of 20 s,3.9323,3.4357,4.515,,,
+s_4,same,2.5-s bins summed,3.769,3.2784,4.3568,32.5,25.0,45.0
+s_4,other,one bin of 20 s,1.8179,1.5483,2.1049,,,
+s_4,other,2.5-s bins summed,1.405,1.1587,1.6829,,,
+s_5,same,one bin of 20 s,3.4031,2.9676,3.8783,,,
+s_5,same,2.5-s bins summed,3.3557,2.9225,3.8278,27.5,25.0,30.0
+s_5,other,one bin of 20 s,1.5807,1.2968,1.8997,,,
+s_5,other,2.5-s bins summed,1.327,1.0475,1.6502,,,
+all,same,one bin of 20 s,4.0721,3.8287,4.3363,,,
+all,same,2.5-s bins summed,3.346,3.1038,3.611,,,
+all,other,one bin of 20 s,1.1156,1.0187,1.2176,,,
+all,other,2.5-s bins summed,0.8976,0.8102,0.993,,,

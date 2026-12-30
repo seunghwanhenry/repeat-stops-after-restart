@@ -1,0 +1,7 @@
+direction,treatment,group_size,ratio_other_10_30,lo,hi,share_of_other_stops_inside
+"found on first half, applied to second",separate alarms,0,2.9194,2.303,3.6475,0.0
+"found on first half, applied to second",group of the paper,8,1.1656,0.7496,1.6918,0.5029
+"found on first half, applied to second","random groups (median of 200, 5th-95th percentile)",8,1.9924,1.4994,2.3895,0.4694
+"found on second half, applied to first",separate alarms,0,3.0172,2.3746,3.7252,0.0
+"found on second half, applied to first",group of the paper,7,1.4974,0.9634,2.0921,0.5792
+"found on second half, applied to first","random groups (median of 200, 5th-95th percentile)",7,2.8244,2.2666,3.3263,0.5199

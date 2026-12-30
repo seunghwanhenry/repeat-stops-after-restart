@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Repeat stops after a restart and the counting of failures in automated production lines"
+type: software
+authors:
+  - family-names: Song
+    given-names: Seunghwan
+    orcid: "https://orcid.org/0000-0002-2497-3785"
+    affiliation: "Korea National University of Transportation"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-30

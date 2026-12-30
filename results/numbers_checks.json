@@ -1,0 +1,3584 @@
+{
+ "alarm.holds.s_1.A_005": {
+  "value": 0.72862,
+  "lo": 0.68632,
+  "hi": 0.76667,
+  "definition": "share of restarts not followed by the same alarm within the window of the machine"
+ },
+ "alarm.holds.s_1.A_010": {
+  "value": 0.76251,
+  "lo": 0.7239,
+  "hi": 0.80202,
+  "definition": "share of restarts not followed by the same alarm within the window of the machine"
+ },
+ "alarm.holds.s_1.A_065": {
+  "value": 0.7493,
+  "lo": 0.74178,
+  "hi": 0.75688,
+  "definition": "share of restarts not followed by the same alarm within the window of the machine"
+ },
+ "alarm.holds.s_1.A_066": {
+  "value": 0.35687,
+  "lo": 0.31993,
+  "hi": 0.39598,
+  "definition": "share of restarts not followed by the same alarm within the window of the machine"
+ },
+ "alarm.holds.s_2.A_005": {
+  "value": 0.76295,
+  "lo": 0.72447,
+  "hi": 0.80171,
+  "definition": "share of restarts not followed by the same alarm within the window of the machine"
+ },
+ "alarm.holds.s_2.A_010": {
+  "value": 0.69909,
+  "lo": 0.67709,
+  "hi": 0.72134,
+  "definition": "share of restarts not followed by the same alarm within the window of the machine"
+ },
+ "alarm.holds.s_2.A_101": {
+  "value": 0.44907,
+  "lo": 0.43782,
+  "hi": 0.4602,
+  "definition": "share of restarts not followed by the same alarm within the window of the machine"
+ },
+ "alarm.holds.s_3.A_006": {
+  "value": 0.99636,
+  "lo": 0.99083,
+  "hi": 1,
+  "definition": "share of restarts not followed by the same alarm within the window of the machine"
+ },
+ "alarm.holds.s_3.A_010": {
+  "value": 0.69481,
+  "lo": 0.61,
+  "hi": 0.82001,
+  "definition": "share of restarts not followed by the same alarm within the window of the machine"
+ },
+ "alarm.holds.s_3.A_101": {
+  "value": 0.82079,
+  "lo": 0.80422,
+  "hi": 0.83804,
+  "definition": "share of restarts not followed by the same alarm within the window of the machine"
+ },
+ "alarm.holds.s_4.A_003": {
+  "value": 0.89991,
+  "lo": 0.87093,
+  "hi": 0.92949,
+  "definition": "share of restarts not followed by the same alarm within the window of the machine"
+ },
+ "alarm.holds.s_4.A_005": {
+  "value": 0.60661,
+  "lo": 0.58098,
+  "hi": 0.63516,
+  "definition": "share of restarts not followed by the same alarm within the window of the machine"
+ },
+ "alarm.holds.s_4.A_010": {
+  "value": 0.60659,
+  "lo": 0.55687,
+  "hi": 0.65748,
+  "definition": "share of restarts not followed by the same alarm within the window of the machine"
+ },
+ "alarm.holds.s_4.A_020": {
+  "value": 0.90041,
+  "lo": 0.87268,
+  "hi": 0.92548,
+  "definition": "share of restarts not followed by the same alarm within the window of the machine"
+ },
+ "alarm.holds.s_5.A_005": {
+  "value": 0.81954,
+  "lo": 0.79234,
+  "hi": 0.84717,
+  "definition": "share of restarts not followed by the same alarm within the window of the machine"
+ },
+ "alarm.holds.s_5.A_010": {
+  "value": 0.92066,
+  "lo": 0.90429,
+  "hi": 0.9357,
+  "definition": "share of restarts not followed by the same alarm within the window of the machine"
+ },
+ "alarm.holds.s_5.A_101": {
+  "value": 0.87132,
+  "lo": 0.86085,
+  "hi": 0.88145,
+  "definition": "share of restarts not followed by the same alarm within the window of the machine"
+ },
+ "alarm.ratio.s_1.A_005": {
+  "value": 3.79394,
+  "lo": 2.16143,
+  "hi": 6.83402,
+  "definition": "corrected same-alarm ratio at 10-30 s, runs after this alarm"
+ },
+ "alarm.ratio.s_1.A_010": {
+  "value": 11.68654,
+  "lo": 6.14789,
+  "hi": 21.33745,
+  "definition": "corrected same-alarm ratio at 10-30 s, runs after this alarm"
+ },
+ "alarm.ratio.s_1.A_065": {
+  "value": 5.54098,
+  "lo": 5.02203,
+  "hi": 6.13936,
+  "definition": "corrected same-alarm ratio at 10-30 s, runs after this alarm"
+ },
+ "alarm.ratio.s_1.A_066": {
+  "value": 2.56879,
+  "lo": 1.3835,
+  "hi": 5.28245,
+  "definition": "corrected same-alarm ratio at 10-30 s, runs after this alarm"
+ },
+ "alarm.ratio.s_2.A_005": {
+  "value": 3.84029,
+  "lo": 2.34606,
+  "hi": 7.46451,
+  "definition": "corrected same-alarm ratio at 10-30 s, runs after this alarm"
+ },
+ "alarm.ratio.s_2.A_010": {
+  "value": 4.29745,
+  "lo": 3.3245,
+  "hi": 5.60127,
+  "definition": "corrected same-alarm ratio at 10-30 s, runs after this alarm"
+ },
+ "alarm.ratio.s_2.A_101": {
+  "value": 7.78069,
+  "lo": 6.69057,
+  "hi": 9.23979,
+  "definition": "corrected same-alarm ratio at 10-30 s, runs after this alarm"
+ },
+ "alarm.ratio.s_3.A_006": {
+  "value": 0.12,
+  "lo": 0,
+  "hi": 0.43365,
+  "definition": "corrected same-alarm ratio at 10-30 s, runs after this alarm"
+ },
+ "alarm.ratio.s_3.A_010": {
+  "value": 14.0158,
+  "lo": 5.14638,
+  "hi": null,
+  "definition": "corrected same-alarm ratio at 10-30 s, runs after this alarm (no upper limit: only 1 same-alarm stops at 60-300 s, so many resamples hold none)"
+ },
+ "alarm.ratio.s_3.A_101": {
+  "value": 3.57246,
+  "lo": 2.75396,
+  "hi": 4.92273,
+  "definition": "corrected same-alarm ratio at 10-30 s, runs after this alarm"
+ },
+ "alarm.ratio.s_4.A_003": {
+  "value": 2.18978,
+  "lo": 1.36891,
+  "hi": 3.54224,
+  "definition": "corrected same-alarm ratio at 10-30 s, runs after this alarm"
+ },
+ "alarm.ratio.s_4.A_005": {
+  "value": 6.21282,
+  "lo": 5.41085,
+  "hi": 7.22918,
+  "definition": "corrected same-alarm ratio at 10-30 s, runs after this alarm"
+ },
+ "alarm.ratio.s_4.A_010": {
+  "value": 5.66496,
+  "lo": 3.95232,
+  "hi": 8.41066,
+  "definition": "corrected same-alarm ratio at 10-30 s, runs after this alarm"
+ },
+ "alarm.ratio.s_4.A_020": {
+  "value": 1.33594,
+  "lo": 0.8252,
+  "hi": 2.03455,
+  "definition": "corrected same-alarm ratio at 10-30 s, runs after this alarm"
+ },
+ "alarm.ratio.s_5.A_005": {
+  "value": 7.04528,
+  "lo": 5.12765,
+  "hi": 9.56683,
+  "definition": "corrected same-alarm ratio at 10-30 s, runs after this alarm"
+ },
+ "alarm.ratio.s_5.A_010": {
+  "value": 3.52722,
+  "lo": 2.22903,
+  "hi": 5.27964,
+  "definition": "corrected same-alarm ratio at 10-30 s, runs after this alarm"
+ },
+ "alarm.ratio.s_5.A_101": {
+  "value": 3.12408,
+  "lo": 2.68324,
+  "hi": 3.65839,
+  "definition": "corrected same-alarm ratio at 10-30 s, runs after this alarm"
+ },
+ "alarm.window.s_1.A_005": {
+  "value": 25,
+  "lo": 20,
+  "hi": 40,
+  "definition": "window (s), runs after this alarm (120: not below 2 before 120 s)"
+ },
+ "alarm.window.s_1.A_010": {
+  "value": 70,
+  "lo": 22.5,
+  "hi": 85,
+  "definition": "window (s), runs after this alarm (120: not below 2 before 120 s)"
+ },
+ "alarm.window.s_1.A_065": {
+  "value": 22.5,
+  "lo": 22.5,
+  "hi": 22.5,
+  "definition": "window (s), runs after this alarm (120: not below 2 before 120 s)"
+ },
+ "alarm.window.s_1.A_066": {
+  "value": 15,
+  "lo": 15,
+  "hi": 17.5,
+  "definition": "window (s), runs after this alarm (120: not below 2 before 120 s)"
+ },
+ "alarm.window.s_2.A_005": {
+  "value": 27.5,
+  "lo": 15,
+  "hi": 47.5,
+  "definition": "window (s), runs after this alarm (120: not below 2 before 120 s)"
+ },
+ "alarm.window.s_2.A_010": {
+  "value": 55,
+  "lo": 25,
+  "hi": 60,
+  "definition": "window (s), runs after this alarm (120: not below 2 before 120 s)"
+ },
+ "alarm.window.s_2.A_101": {
+  "value": 55,
+  "lo": 32.5,
+  "hi": 62.5,
+  "definition": "window (s), runs after this alarm (120: not below 2 before 120 s)"
+ },
+ "alarm.window.s_3.A_006": {
+  "value": 0,
+  "lo": 0,
+  "hi": 100,
+  "definition": "window (s), runs after this alarm (120: not below 2 before 120 s)"
+ },
+ "alarm.window.s_3.A_010": {
+  "value": 55,
+  "lo": 12.5,
+  "hi": 55,
+  "definition": "window (s), runs after this alarm (120: not below 2 before 120 s)"
+ },
+ "alarm.window.s_3.A_101": {
+  "value": 25,
+  "lo": 20,
+  "hi": 27.5,
+  "definition": "window (s), runs after this alarm (120: not below 2 before 120 s)"
+ },
+ "alarm.window.s_4.A_003": {
+  "value": 27.5,
+  "lo": 0,
+  "hi": 32.5,
+  "definition": "window (s), runs after this alarm (120: not below 2 before 120 s)"
+ },
+ "alarm.window.s_4.A_005": {
+  "value": 50,
+  "lo": 40,
+  "hi": 57.5,
+  "definition": "window (s), runs after this alarm (120: not below 2 before 120 s)"
+ },
+ "alarm.window.s_4.A_010": {
+  "value": 47.5,
+  "lo": 22.5,
+  "hi": 57.5,
+  "definition": "window (s), runs after this alarm (120: not below 2 before 120 s)"
+ },
+ "alarm.window.s_4.A_020": {
+  "value": 0,
+  "lo": 0,
+  "hi": 37.5,
+  "definition": "window (s), runs after this alarm (120: not below 2 before 120 s)"
+ },
+ "alarm.window.s_5.A_005": {
+  "value": 42.5,
+  "lo": 32.5,
+  "hi": 60,
+  "definition": "window (s), runs after this alarm (120: not below 2 before 120 s)"
+ },
+ "alarm.window.s_5.A_010": {
+  "value": 22.5,
+  "lo": 17.5,
+  "hi": 27.5,
+  "definition": "window (s), runs after this alarm (120: not below 2 before 120 s)"
+ },
+ "alarm.window.s_5.A_101": {
+  "value": 25,
+  "lo": 22.5,
+  "hi": 32.5,
+  "definition": "window (s), runs after this alarm (120: not below 2 before 120 s)"
+ },
+ "base.fall.s_1": {
+  "value": 0.01914,
+  "lo": 0.01572,
+  "hi": 0.02294,
+  "definition": "same-alarm ratio at 30-60 s over that at 5-10 s, strata of one day"
+ },
+ "base.fall.s_2": {
+  "value": 0.04264,
+  "lo": 0.03698,
+  "hi": 0.04908,
+  "definition": "same-alarm ratio at 30-60 s over that at 5-10 s, strata of one day"
+ },
+ "base.fall.s_3": {
+  "value": 0.09152,
+  "lo": 0.07254,
+  "hi": 0.11343,
+  "definition": "same-alarm ratio at 30-60 s over that at 5-10 s, strata of one day"
+ },
+ "base.fall.s_4": {
+  "value": 0.13012,
+  "lo": 0.11089,
+  "hi": 0.15225,
+  "definition": "same-alarm ratio at 30-60 s over that at 5-10 s, strata of one day"
+ },
+ "base.fall.s_5": {
+  "value": 0.14033,
+  "lo": 0.11875,
+  "hi": 0.1658,
+  "definition": "same-alarm ratio at 30-60 s over that at 5-10 s, strata of one day"
+ },
+ "base.mismatches_with_paper": {
+  "value": 0,
+  "lo": null,
+  "hi": null,
+  "definition": "base values that differ from numbers_packaging.json by more than rounding"
+ },
+ "base.peak_bin.s_1": {
+  "value": 7.5,
+  "lo": 7.5,
+  "hi": 7.5,
+  "definition": "left edge of the bin with the highest smoothed same-alarm ratio (s), strata of one day"
+ },
+ "base.peak_bin.s_2": {
+  "value": 7.5,
+  "lo": 7.5,
+  "hi": 7.5,
+  "definition": "left edge of the bin with the highest smoothed same-alarm ratio (s), strata of one day"
+ },
+ "base.peak_bin.s_3": {
+  "value": 7.5,
+  "lo": 7.5,
+  "hi": 7.5,
+  "definition": "left edge of the bin with the highest smoothed same-alarm ratio (s), strata of one day"
+ },
+ "base.peak_bin.s_4": {
+  "value": 5,
+  "lo": 5,
+  "hi": 5,
+  "definition": "left edge of the bin with the highest smoothed same-alarm ratio (s), strata of one day"
+ },
+ "base.peak_bin.s_5": {
+  "value": 7.5,
+  "lo": 7.5,
+  "hi": 7.5,
+  "definition": "left edge of the bin with the highest smoothed same-alarm ratio (s), strata of one day"
+ },
+ "base.ratio_10_30.other.s_1": {
+  "value": 1.09835,
+  "lo": 0.90743,
+  "hi": 1.29834,
+  "definition": "corrected ratio at 10-30 s, other alarm, strata of one day"
+ },
+ "base.ratio_10_30.other.s_2": {
+  "value": 1.31893,
+  "lo": 1.11822,
+  "hi": 1.53493,
+  "definition": "corrected ratio at 10-30 s, other alarm, strata of one day"
+ },
+ "base.ratio_10_30.other.s_3": {
+  "value": 0.79761,
+  "lo": 0.48334,
+  "hi": 1.17683,
+  "definition": "corrected ratio at 10-30 s, other alarm, strata of one day"
+ },
+ "base.ratio_10_30.other.s_4": {
+  "value": 2.96338,
+  "lo": 2.51291,
+  "hi": 3.48674,
+  "definition": "corrected ratio at 10-30 s, other alarm, strata of one day"
+ },
+ "base.ratio_10_30.other.s_5": {
+  "value": 2.05915,
+  "lo": 1.69971,
+  "hi": 2.45907,
+  "definition": "corrected ratio at 10-30 s, other alarm, strata of one day"
+ },
+ "base.ratio_10_30.same.s_1": {
+  "value": 5.32641,
+  "lo": 4.85238,
+  "hi": 5.85065,
+  "definition": "corrected ratio at 10-30 s, same alarm, strata of one day"
+ },
+ "base.ratio_10_30.same.s_2": {
+  "value": 5.94411,
+  "lo": 5.28203,
+  "hi": 6.6567,
+  "definition": "corrected ratio at 10-30 s, same alarm, strata of one day"
+ },
+ "base.ratio_10_30.same.s_3": {
+  "value": 3.28599,
+  "lo": 2.57296,
+  "hi": 4.22227,
+  "definition": "corrected ratio at 10-30 s, same alarm, strata of one day"
+ },
+ "base.ratio_10_30.same.s_4": {
+  "value": 3.91663,
+  "lo": 3.37325,
+  "hi": 4.54768,
+  "definition": "corrected ratio at 10-30 s, same alarm, strata of one day"
+ },
+ "base.ratio_10_30.same.s_5": {
+  "value": 3.37776,
+  "lo": 2.92966,
+  "hi": 3.84783,
+  "definition": "corrected ratio at 10-30 s, same alarm, strata of one day"
+ },
+ "base.rise.s_1": {
+  "value": 2.97821,
+  "lo": 2.72116,
+  "hi": 3.26879,
+  "definition": "same-alarm ratio at 5-10 s over that at 0-5 s, strata of one day"
+ },
+ "base.rise.s_2": {
+  "value": 5.84173,
+  "lo": 5.33519,
+  "hi": 6.41771,
+  "definition": "same-alarm ratio at 5-10 s over that at 0-5 s, strata of one day"
+ },
+ "base.rise.s_3": {
+  "value": 5.98797,
+  "lo": 4.48425,
+  "hi": 8.44484,
+  "definition": "same-alarm ratio at 5-10 s over that at 0-5 s, strata of one day"
+ },
+ "base.rise.s_4": {
+  "value": 2.18775,
+  "lo": 1.86735,
+  "hi": 2.55144,
+  "definition": "same-alarm ratio at 5-10 s over that at 0-5 s, strata of one day"
+ },
+ "base.rise.s_5": {
+  "value": 4.56341,
+  "lo": 3.78594,
+  "hi": 5.55329,
+  "definition": "same-alarm ratio at 5-10 s over that at 0-5 s, strata of one day"
+ },
+ "base.runs.all": {
+  "value": 68955,
+  "lo": null,
+  "hi": null,
+  "definition": "runs directly after a stop with adjoining records on both sides"
+ },
+ "base.runs.s_1": {
+  "value": 27187,
+  "lo": null,
+  "hi": null,
+  "definition": "the same, one machine"
+ },
+ "base.runs.s_2": {
+  "value": 12596,
+  "lo": null,
+  "hi": null,
+  "definition": "the same, one machine"
+ },
+ "base.runs.s_3": {
+  "value": 4034,
+  "lo": null,
+  "hi": null,
+  "definition": "the same, one machine"
+ },
+ "base.runs.s_4": {
+  "value": 12483,
+  "lo": null,
+  "hi": null,
+  "definition": "the same, one machine"
+ },
+ "base.runs.s_5": {
+  "value": 12655,
+  "lo": null,
+  "hi": null,
+  "definition": "the same, one machine"
+ },
+ "base.window.s_1": {
+  "value": 22.5,
+  "lo": 22.5,
+  "hi": 22.5,
+  "definition": "window (s), strata of one day"
+ },
+ "base.window.s_2": {
+  "value": 55,
+  "lo": 37.5,
+  "hi": 57.5,
+  "definition": "window (s), strata of one day"
+ },
+ "base.window.s_3": {
+  "value": 22.5,
+  "lo": 20,
+  "hi": 25,
+  "definition": "window (s), strata of one day"
+ },
+ "base.window.s_4": {
+  "value": 37.5,
+  "lo": 30,
+  "hi": 47.5,
+  "definition": "window (s), strata of one day"
+ },
+ "base.window.s_5": {
+  "value": 27.5,
+  "lo": 25,
+  "hi": 32.5,
+  "definition": "window (s), strata of one day"
+ },
+ "extra.A_066_holds.all_runs": {
+  "value": 0.35687,
+  "lo": null,
+  "hi": null,
+  "definition": "share of restarts after A_066 in s_1 that hold, all runs, those cut short count as held"
+ },
+ "extra.A_066_holds.kaplan_meier": {
+  "value": 0.25854,
+  "lo": null,
+  "hi": null,
+  "definition": "share of restarts after A_066 in s_1 that hold, runs cut short within W treated as censored (Kaplan-Meier)"
+ },
+ "extra.A_066_holds.without_all_cut_short": {
+  "value": 0.21036,
+  "lo": null,
+  "hi": null,
+  "definition": "share of restarts after A_066 in s_1 that hold, runs that ended in another machine state or in another alarm within W left out"
+ },
+ "extra.A_066_holds.without_censored": {
+  "value": 0.22631,
+  "lo": null,
+  "hi": null,
+  "definition": "share of restarts after A_066 in s_1 that hold, runs that ended in another machine state within W left out"
+ },
+ "extra.events_with_2_or_more_stops.s_1": {
+  "value": 0.20123,
+  "lo": null,
+  "hi": null,
+  "definition": "share of joined events that hold 2 or more recorded stops"
+ },
+ "extra.events_with_2_or_more_stops.s_2": {
+  "value": 0.23326,
+  "lo": null,
+  "hi": null,
+  "definition": "share of joined events that hold 2 or more recorded stops"
+ },
+ "extra.events_with_2_or_more_stops.s_3": {
+  "value": 0.07113,
+  "lo": null,
+  "hi": null,
+  "definition": "share of joined events that hold 2 or more recorded stops"
+ },
+ "extra.events_with_2_or_more_stops.s_4": {
+  "value": 0.13281,
+  "lo": null,
+  "hi": null,
+  "definition": "share of joined events that hold 2 or more recorded stops"
+ },
+ "extra.events_with_2_or_more_stops.s_5": {
+  "value": 0.09009,
+  "lo": null,
+  "hi": null,
+  "definition": "share of joined events that hold 2 or more recorded stops"
+ },
+ "extra.events_with_3_or_more_stops.s_1": {
+  "value": 0.0378,
+  "lo": null,
+  "hi": null,
+  "definition": "share of joined events that hold 3 or more recorded stops"
+ },
+ "extra.events_with_3_or_more_stops.s_2": {
+  "value": 0.08688,
+  "lo": null,
+  "hi": null,
+  "definition": "share of joined events that hold 3 or more recorded stops"
+ },
+ "extra.events_with_3_or_more_stops.s_3": {
+  "value": 0.00972,
+  "lo": null,
+  "hi": null,
+  "definition": "share of joined events that hold 3 or more recorded stops"
+ },
+ "extra.events_with_3_or_more_stops.s_4": {
+  "value": 0.04619,
+  "lo": null,
+  "hi": null,
+  "definition": "share of joined events that hold 3 or more recorded stops"
+ },
+ "extra.events_with_3_or_more_stops.s_5": {
+  "value": 0.01269,
+  "lo": null,
+  "hi": null,
+  "definition": "share of joined events that hold 3 or more recorded stops"
+ },
+ "extra.gain_pct_any_alarm.s_1": {
+  "value": 30.2424,
+  "lo": null,
+  "hi": null,
+  "definition": "MTBF against every stop (% more) if stops of any alarm within W are joined"
+ },
+ "extra.gain_pct_any_alarm.s_2": {
+  "value": 50.19465,
+  "lo": null,
+  "hi": null,
+  "definition": "MTBF against every stop (% more) if stops of any alarm within W are joined"
+ },
+ "extra.gain_pct_any_alarm.s_3": {
+  "value": 9.16084,
+  "lo": null,
+  "hi": null,
+  "definition": "MTBF against every stop (% more) if stops of any alarm within W are joined"
+ },
+ "extra.gain_pct_any_alarm.s_4": {
+  "value": 32.66938,
+  "lo": null,
+  "hi": null,
+  "definition": "MTBF against every stop (% more) if stops of any alarm within W are joined"
+ },
+ "extra.gain_pct_any_alarm.s_5": {
+  "value": 14.20645,
+  "lo": null,
+  "hi": null,
+  "definition": "MTBF against every stop (% more) if stops of any alarm within W are joined"
+ },
+ "extra.gain_pct_at_window_limits.s_1": {
+  "value": 26.45006,
+  "lo": 26.45006,
+  "hi": 26.45006,
+  "definition": "MTBF against every stop (% more); lo and hi: the same with W at its lower (22.5 s) and upper (22.5 s) limit"
+ },
+ "extra.gain_pct_at_window_limits.s_2": {
+  "value": 36.26089,
+  "lo": 33.76223,
+  "hi": 36.49658,
+  "definition": "MTBF against every stop (% more); lo and hi: the same with W at its lower (37.5 s) and upper (57.5 s) limit"
+ },
+ "extra.gain_pct_at_window_limits.s_3": {
+  "value": 8.4329,
+  "lo": 8.10249,
+  "hi": 8.67446,
+  "definition": "MTBF against every stop (% more); lo and hi: the same with W at its lower (20 s) and upper (25 s) limit"
+ },
+ "extra.gain_pct_at_window_limits.s_4": {
+  "value": 22.16346,
+  "lo": 20.57347,
+  "hi": 23.99783,
+  "definition": "MTBF against every stop (% more); lo and hi: the same with W at its lower (30 s) and upper (47.5 s) limit"
+ },
+ "extra.gain_pct_at_window_limits.s_5": {
+  "value": 10.74779,
+  "lo": 10.27614,
+  "hi": 11.44741,
+  "definition": "MTBF against every stop (% more); lo and hi: the same with W at its lower (25 s) and upper (32.5 s) limit"
+ },
+ "extra.ratio_without_over_with_weight.s_1": {
+  "value": 1.01109,
+  "lo": 0.94482,
+  "hi": 1.08556,
+  "definition": "that ratio over the corrected ratio (1 if the ratio is common to all strata)"
+ },
+ "extra.ratio_without_over_with_weight.s_2": {
+  "value": 0.97489,
+  "lo": 0.88763,
+  "hi": 1.07789,
+  "definition": "that ratio over the corrected ratio (1 if the ratio is common to all strata)"
+ },
+ "extra.ratio_without_over_with_weight.s_3": {
+  "value": 0.60839,
+  "lo": 0.50969,
+  "hi": 0.72971,
+  "definition": "that ratio over the corrected ratio (1 if the ratio is common to all strata)"
+ },
+ "extra.ratio_without_over_with_weight.s_4": {
+  "value": 1.03329,
+  "lo": 0.92765,
+  "hi": 1.14895,
+  "definition": "that ratio over the corrected ratio (1 if the ratio is common to all strata)"
+ },
+ "extra.ratio_without_over_with_weight.s_5": {
+  "value": 0.87631,
+  "lo": 0.80528,
+  "hi": 0.94974,
+  "definition": "that ratio over the corrected ratio (1 if the ratio is common to all strata)"
+ },
+ "extra.ratio_without_weight.s_1": {
+  "value": 5.38548,
+  "lo": 4.70133,
+  "hi": 6.18001,
+  "definition": "same-alarm ratio at 10-30 s over pairs of different runs without the factor 1/n"
+ },
+ "extra.ratio_without_weight.s_2": {
+  "value": 5.79485,
+  "lo": 4.99112,
+  "hi": 6.83478,
+  "definition": "same-alarm ratio at 10-30 s over pairs of different runs without the factor 1/n"
+ },
+ "extra.ratio_without_weight.s_3": {
+  "value": 1.99917,
+  "lo": 1.44822,
+  "hi": 2.92588,
+  "definition": "same-alarm ratio at 10-30 s over pairs of different runs without the factor 1/n"
+ },
+ "extra.ratio_without_weight.s_4": {
+  "value": 4.04702,
+  "lo": 3.29125,
+  "hi": 4.94008,
+  "definition": "same-alarm ratio at 10-30 s over pairs of different runs without the factor 1/n"
+ },
+ "extra.ratio_without_weight.s_5": {
+  "value": 2.95995,
+  "lo": 2.48407,
+  "hi": 3.52004,
+  "definition": "same-alarm ratio at 10-30 s over pairs of different runs without the factor 1/n"
+ },
+ "hold.after_return.all": {
+  "value": 0.66336,
+  "lo": null,
+  "hi": null,
+  "definition": "the same, five machines together"
+ },
+ "hold.after_return.s_1": {
+  "value": 0.731,
+  "lo": 0.71095,
+  "hi": 0.74961,
+  "definition": "share of restarts not followed by the same alarm within W, after a stop that was itself joined"
+ },
+ "hold.after_return.s_2": {
+  "value": 0.60499,
+  "lo": 0.58927,
+  "hi": 0.62133,
+  "definition": "share of restarts not followed by the same alarm within W, after a stop that was itself joined"
+ },
+ "hold.after_return.s_3": {
+  "value": 0.82143,
+  "lo": 0.77543,
+  "hi": 0.86477,
+  "definition": "share of restarts not followed by the same alarm within W, after a stop that was itself joined"
+ },
+ "hold.after_return.s_4": {
+  "value": 0.49001,
+  "lo": 0.45932,
+  "hi": 0.52005,
+  "definition": "share of restarts not followed by the same alarm within W, after a stop that was itself joined"
+ },
+ "hold.after_return.s_5": {
+  "value": 0.81236,
+  "lo": 0.78513,
+  "hi": 0.83772,
+  "definition": "share of restarts not followed by the same alarm within W, after a stop that was itself joined"
+ },
+ "hold.first.all": {
+  "value": 0.77942,
+  "lo": null,
+  "hi": null,
+  "definition": "the same, five machines together"
+ },
+ "hold.first.s_1": {
+  "value": 0.75426,
+  "lo": 0.74482,
+  "hi": 0.76335,
+  "definition": "share of restarts not followed by the same alarm within W, after a stop that was not joined to the one before it"
+ },
+ "hold.first.s_2": {
+  "value": 0.6472,
+  "lo": 0.63286,
+  "hi": 0.66133,
+  "definition": "share of restarts not followed by the same alarm within W, after a stop that was not joined to the one before it"
+ },
+ "hold.first.s_3": {
+  "value": 0.8538,
+  "lo": 0.83979,
+  "hi": 0.86824,
+  "definition": "share of restarts not followed by the same alarm within W, after a stop that was not joined to the one before it"
+ },
+ "hold.first.s_4": {
+  "value": 0.79921,
+  "lo": 0.78511,
+  "hi": 0.81326,
+  "definition": "share of restarts not followed by the same alarm within W, after a stop that was not joined to the one before it"
+ },
+ "hold.first.s_5": {
+  "value": 0.88455,
+  "lo": 0.87729,
+  "hi": 0.89228,
+  "definition": "share of restarts not followed by the same alarm within W, after a stop that was not joined to the one before it"
+ },
+ "join.events.estimated_window.s_1": {
+  "value": 25792,
+  "lo": null,
+  "hi": null,
+  "definition": "events, estimated window: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.estimated_window.s_2": {
+  "value": 12741,
+  "lo": null,
+  "hi": null,
+  "definition": "events, estimated window: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.estimated_window.s_3": {
+  "value": 7198,
+  "lo": null,
+  "hi": null,
+  "definition": "events, estimated window: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.estimated_window.s_4": {
+  "value": 14939,
+  "lo": null,
+  "hi": null,
+  "definition": "events, estimated window: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.estimated_window.s_5": {
+  "value": 14496,
+  "lo": null,
+  "hi": null,
+  "definition": "events, estimated window: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.every_stop.s_1": {
+  "value": 32614,
+  "lo": null,
+  "hi": null,
+  "definition": "events, every stop"
+ },
+ "join.events.every_stop.s_2": {
+  "value": 17361,
+  "lo": null,
+  "hi": null,
+  "definition": "events, every stop"
+ },
+ "join.events.every_stop.s_3": {
+  "value": 7805,
+  "lo": null,
+  "hi": null,
+  "definition": "events, every stop"
+ },
+ "join.events.every_stop.s_4": {
+  "value": 18250,
+  "lo": null,
+  "hi": null,
+  "definition": "events, every stop"
+ },
+ "join.events.every_stop.s_5": {
+  "value": 16054,
+  "lo": null,
+  "hi": null,
+  "definition": "events, every stop"
+ },
+ "join.events.fixed_10_s.s_1": {
+  "value": 28921,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 10 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_10_s.s_2": {
+  "value": 14048,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 10 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_10_s.s_3": {
+  "value": 7396,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 10 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_10_s.s_4": {
+  "value": 16256,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 10 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_10_s.s_5": {
+  "value": 15266,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 10 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_180_s.s_1": {
+  "value": 23191,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 180 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_180_s.s_2": {
+  "value": 12238,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 180 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_180_s.s_3": {
+  "value": 6645,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 180 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_180_s.s_4": {
+  "value": 13724,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 180 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_180_s.s_5": {
+  "value": 13030,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 180 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_30_s.s_1": {
+  "value": 25669,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 30 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_30_s.s_2": {
+  "value": 13130,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 30 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_30_s.s_3": {
+  "value": 7163,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 30 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_30_s.s_4": {
+  "value": 15136,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 30 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_30_s.s_5": {
+  "value": 14451,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 30 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_60_s.s_1": {
+  "value": 25365,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 60 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_60_s.s_2": {
+  "value": 12700,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 60 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_60_s.s_3": {
+  "value": 6999,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 60 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_60_s.s_4": {
+  "value": 14553,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 60 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.events.fixed_60_s.s_5": {
+  "value": 14074,
+  "lo": null,
+  "hi": null,
+  "definition": "events, fixed 60 s: same-alarm stops after a run of at most this length joined"
+ },
+ "join.gain_pct.estimated_window.s_1": {
+  "value": 26.45006,
+  "lo": 25.42721,
+  "hi": 27.4856,
+  "definition": "MTBF against that of every stop (% more), estimated window"
+ },
+ "join.gain_pct.estimated_window.s_2": {
+  "value": 36.26089,
+  "lo": 34.26031,
+  "hi": 38.33696,
+  "definition": "MTBF against that of every stop (% more), estimated window"
+ },
+ "join.gain_pct.estimated_window.s_3": {
+  "value": 8.4329,
+  "lo": 7.48963,
+  "hi": 9.41882,
+  "definition": "MTBF against that of every stop (% more), estimated window"
+ },
+ "join.gain_pct.estimated_window.s_4": {
+  "value": 22.16346,
+  "lo": 20.00676,
+  "hi": 24.54588,
+  "definition": "MTBF against that of every stop (% more), estimated window"
+ },
+ "join.gain_pct.estimated_window.s_5": {
+  "value": 10.74779,
+  "lo": 9.92631,
+  "hi": 11.57651,
+  "definition": "MTBF against that of every stop (% more), estimated window"
+ },
+ "join.gain_pct.every_stop.s_1": {
+  "value": 0,
+  "lo": 0,
+  "hi": 0,
+  "definition": "MTBF against that of every stop (% more), every stop"
+ },
+ "join.gain_pct.every_stop.s_2": {
+  "value": 0,
+  "lo": 0,
+  "hi": 0,
+  "definition": "MTBF against that of every stop (% more), every stop"
+ },
+ "join.gain_pct.every_stop.s_3": {
+  "value": 0,
+  "lo": 0,
+  "hi": 0,
+  "definition": "MTBF against that of every stop (% more), every stop"
+ },
+ "join.gain_pct.every_stop.s_4": {
+  "value": 0,
+  "lo": 0,
+  "hi": 0,
+  "definition": "MTBF against that of every stop (% more), every stop"
+ },
+ "join.gain_pct.every_stop.s_5": {
+  "value": 0,
+  "lo": 0,
+  "hi": 0,
+  "definition": "MTBF against that of every stop (% more), every stop"
+ },
+ "join.gain_pct.fixed_10_s.s_1": {
+  "value": 12.76927,
+  "lo": 12.17028,
+  "hi": 13.39288,
+  "definition": "MTBF against that of every stop (% more), fixed 10 s"
+ },
+ "join.gain_pct.fixed_10_s.s_2": {
+  "value": 23.58343,
+  "lo": 22.0754,
+  "hi": 25.2206,
+  "definition": "MTBF against that of every stop (% more), fixed 10 s"
+ },
+ "join.gain_pct.fixed_10_s.s_3": {
+  "value": 5.53002,
+  "lo": 4.78603,
+  "hi": 6.32572,
+  "definition": "MTBF against that of every stop (% more), fixed 10 s"
+ },
+ "join.gain_pct.fixed_10_s.s_4": {
+  "value": 12.26624,
+  "lo": 10.67826,
+  "hi": 14.01534,
+  "definition": "MTBF against that of every stop (% more), fixed 10 s"
+ },
+ "join.gain_pct.fixed_10_s.s_5": {
+  "value": 5.1618,
+  "lo": 4.69468,
+  "hi": 5.64097,
+  "definition": "MTBF against that of every stop (% more), fixed 10 s"
+ },
+ "join.gain_pct.fixed_180_s.s_1": {
+  "value": 40.63214,
+  "lo": 39.06824,
+  "hi": 42.23183,
+  "definition": "MTBF against that of every stop (% more), fixed 180 s"
+ },
+ "join.gain_pct.fixed_180_s.s_2": {
+  "value": 41.86142,
+  "lo": 39.6007,
+  "hi": 44.35462,
+  "definition": "MTBF against that of every stop (% more), fixed 180 s"
+ },
+ "join.gain_pct.fixed_180_s.s_3": {
+  "value": 17.45673,
+  "lo": 15.65786,
+  "hi": 19.38246,
+  "definition": "MTBF against that of every stop (% more), fixed 180 s"
+ },
+ "join.gain_pct.fixed_180_s.s_4": {
+  "value": 32.97872,
+  "lo": 30.21127,
+  "hi": 36.01497,
+  "definition": "MTBF against that of every stop (% more), fixed 180 s"
+ },
+ "join.gain_pct.fixed_180_s.s_5": {
+  "value": 23.20798,
+  "lo": 21.64085,
+  "hi": 24.75845,
+  "definition": "MTBF against that of every stop (% more), fixed 180 s"
+ },
+ "join.gain_pct.fixed_30_s.s_1": {
+  "value": 27.05598,
+  "lo": 26.00424,
+  "hi": 28.14861,
+  "definition": "MTBF against that of every stop (% more), fixed 30 s"
+ },
+ "join.gain_pct.fixed_30_s.s_2": {
+  "value": 32.22391,
+  "lo": 30.43399,
+  "hi": 34.1527,
+  "definition": "MTBF against that of every stop (% more), fixed 30 s"
+ },
+ "join.gain_pct.fixed_30_s.s_3": {
+  "value": 8.96273,
+  "lo": 7.98788,
+  "hi": 9.98115,
+  "definition": "MTBF against that of every stop (% more), fixed 30 s"
+ },
+ "join.gain_pct.fixed_30_s.s_4": {
+  "value": 20.57347,
+  "lo": 18.4656,
+  "hi": 22.88644,
+  "definition": "MTBF against that of every stop (% more), fixed 30 s"
+ },
+ "join.gain_pct.fixed_30_s.s_5": {
+  "value": 11.09266,
+  "lo": 10.26165,
+  "hi": 11.93578,
+  "definition": "MTBF against that of every stop (% more), fixed 30 s"
+ },
+ "join.gain_pct.fixed_60_s.s_1": {
+  "value": 28.57875,
+  "lo": 27.47765,
+  "hi": 29.70991,
+  "definition": "MTBF against that of every stop (% more), fixed 60 s"
+ },
+ "join.gain_pct.fixed_60_s.s_2": {
+  "value": 36.70079,
+  "lo": 34.68966,
+  "hi": 38.81454,
+  "definition": "MTBF against that of every stop (% more), fixed 60 s"
+ },
+ "join.gain_pct.fixed_60_s.s_3": {
+  "value": 11.51593,
+  "lo": 10.32513,
+  "hi": 12.77367,
+  "definition": "MTBF against that of every stop (% more), fixed 60 s"
+ },
+ "join.gain_pct.fixed_60_s.s_4": {
+  "value": 25.4037,
+  "lo": 22.93338,
+  "hi": 28.00075,
+  "definition": "MTBF against that of every stop (% more), fixed 60 s"
+ },
+ "join.gain_pct.fixed_60_s.s_5": {
+  "value": 14.0685,
+  "lo": 13.02818,
+  "hi": 15.10901,
+  "definition": "MTBF against that of every stop (% more), fixed 60 s"
+ },
+ "join.mtbf_min.estimated_window.s_1": {
+  "value": 17.92371,
+  "lo": 17.37506,
+  "hi": 18.47473,
+  "definition": "MTBF (min), production time over events, estimated window"
+ },
+ "join.mtbf_min.estimated_window.s_2": {
+  "value": 6.38756,
+  "lo": 6.14975,
+  "hi": 6.63737,
+  "definition": "MTBF (min), production time over events, estimated window"
+ },
+ "join.mtbf_min.estimated_window.s_3": {
+  "value": 25.18474,
+  "lo": 23.66565,
+  "hi": 26.90977,
+  "definition": "MTBF (min), production time over events, estimated window"
+ },
+ "join.mtbf_min.estimated_window.s_4": {
+  "value": 10.83655,
+  "lo": 10.20012,
+  "hi": 11.53126,
+  "definition": "MTBF (min), production time over events, estimated window"
+ },
+ "join.mtbf_min.estimated_window.s_5": {
+  "value": 19.07892,
+  "lo": 18.19474,
+  "hi": 20.04145,
+  "definition": "MTBF (min), production time over events, estimated window"
+ },
+ "join.mtbf_min.every_stop.s_1": {
+  "value": 14.17454,
+  "lo": 13.71661,
+  "hi": 14.63864,
+  "definition": "MTBF (min), production time over events, every stop"
+ },
+ "join.mtbf_min.every_stop.s_2": {
+  "value": 4.68774,
+  "lo": 4.50713,
+  "hi": 4.88461,
+  "definition": "MTBF (min), production time over events, every stop"
+ },
+ "join.mtbf_min.every_stop.s_3": {
+  "value": 23.22611,
+  "lo": 21.80505,
+  "hi": 24.82003,
+  "definition": "MTBF (min), production time over events, every stop"
+ },
+ "join.mtbf_min.every_stop.s_4": {
+  "value": 8.87053,
+  "lo": 8.29009,
+  "hi": 9.513,
+  "definition": "MTBF (min), production time over events, every stop"
+ },
+ "join.mtbf_min.every_stop.s_5": {
+  "value": 17.22736,
+  "lo": 16.4153,
+  "hi": 18.11047,
+  "definition": "MTBF (min), production time over events, every stop"
+ },
+ "join.mtbf_min.fixed_10_s.s_1": {
+  "value": 15.98452,
+  "lo": 15.48478,
+  "hi": 16.49971,
+  "definition": "MTBF (min), production time over events, fixed 10 s"
+ },
+ "join.mtbf_min.fixed_10_s.s_2": {
+  "value": 5.79327,
+  "lo": 5.57049,
+  "hi": 6.0296,
+  "definition": "MTBF (min), production time over events, fixed 10 s"
+ },
+ "join.mtbf_min.fixed_10_s.s_3": {
+  "value": 24.51051,
+  "lo": 23.03802,
+  "hi": 26.18607,
+  "definition": "MTBF (min), production time over events, fixed 10 s"
+ },
+ "join.mtbf_min.fixed_10_s.s_4": {
+  "value": 9.95861,
+  "lo": 9.3374,
+  "hi": 10.62489,
+  "definition": "MTBF (min), production time over events, fixed 10 s"
+ },
+ "join.mtbf_min.fixed_10_s.s_5": {
+  "value": 18.1166,
+  "lo": 17.26651,
+  "hi": 19.02185,
+  "definition": "MTBF (min), production time over events, fixed 10 s"
+ },
+ "join.mtbf_min.fixed_180_s.s_1": {
+  "value": 19.93395,
+  "lo": 19.33792,
+  "hi": 20.5182,
+  "definition": "MTBF (min), production time over events, fixed 180 s"
+ },
+ "join.mtbf_min.fixed_180_s.s_2": {
+  "value": 6.6501,
+  "lo": 6.40084,
+  "hi": 6.90816,
+  "definition": "MTBF (min), production time over events, fixed 180 s"
+ },
+ "join.mtbf_min.fixed_180_s.s_3": {
+  "value": 27.28063,
+  "lo": 25.72912,
+  "hi": 29.03998,
+  "definition": "MTBF (min), production time over events, fixed 180 s"
+ },
+ "join.mtbf_min.fixed_180_s.s_4": {
+  "value": 11.79592,
+  "lo": 11.12434,
+  "hi": 12.52078,
+  "definition": "MTBF (min), production time over events, fixed 180 s"
+ },
+ "join.mtbf_min.fixed_180_s.s_5": {
+  "value": 21.22549,
+  "lo": 20.26339,
+  "hi": 22.26921,
+  "definition": "MTBF (min), production time over events, fixed 180 s"
+ },
+ "join.mtbf_min.fixed_30_s.s_1": {
+  "value": 18.0096,
+  "lo": 17.46393,
+  "hi": 18.5604,
+  "definition": "MTBF (min), production time over events, fixed 30 s"
+ },
+ "join.mtbf_min.fixed_30_s.s_2": {
+  "value": 6.19832,
+  "lo": 5.96634,
+  "hi": 6.43931,
+  "definition": "MTBF (min), production time over events, fixed 30 s"
+ },
+ "join.mtbf_min.fixed_30_s.s_3": {
+  "value": 25.3078,
+  "lo": 23.77509,
+  "hi": 27.01603,
+  "definition": "MTBF (min), production time over events, fixed 30 s"
+ },
+ "join.mtbf_min.fixed_30_s.s_4": {
+  "value": 10.69551,
+  "lo": 10.06554,
+  "hi": 11.37141,
+  "definition": "MTBF (min), production time over events, fixed 30 s"
+ },
+ "join.mtbf_min.fixed_30_s.s_5": {
+  "value": 19.13834,
+  "lo": 18.24593,
+  "hi": 20.0935,
+  "definition": "MTBF (min), production time over events, fixed 30 s"
+ },
+ "join.mtbf_min.fixed_60_s.s_1": {
+  "value": 18.22544,
+  "lo": 17.67429,
+  "hi": 18.78177,
+  "definition": "MTBF (min), production time over events, fixed 60 s"
+ },
+ "join.mtbf_min.fixed_60_s.s_2": {
+  "value": 6.40818,
+  "lo": 6.17051,
+  "hi": 6.65604,
+  "definition": "MTBF (min), production time over events, fixed 60 s"
+ },
+ "join.mtbf_min.fixed_60_s.s_3": {
+  "value": 25.90081,
+  "lo": 24.39736,
+  "hi": 27.6645,
+  "definition": "MTBF (min), production time over events, fixed 60 s"
+ },
+ "join.mtbf_min.fixed_60_s.s_4": {
+  "value": 11.12397,
+  "lo": 10.47778,
+  "hi": 11.81651,
+  "definition": "MTBF (min), production time over events, fixed 60 s"
+ },
+ "join.mtbf_min.fixed_60_s.s_5": {
+  "value": 19.65099,
+  "lo": 18.74921,
+  "hi": 20.62752,
+  "definition": "MTBF (min), production time over events, fixed 60 s"
+ },
+ "nobackground.A_066_share_in_s_1": {
+  "value": 0.8845,
+  "lo": 0.84781,
+  "hi": 0.91704,
+  "definition": "share of A_066 among all early repeats of s_1 in strata without background"
+ },
+ "nobackground.early_repeats.s_1": {
+  "value": 1316,
+  "lo": null,
+  "hi": null,
+  "definition": "their number"
+ },
+ "nobackground.early_repeats.s_1.A_066": {
+  "value": 1164,
+  "lo": null,
+  "hi": null,
+  "definition": "number of such stops of A_066 in s_1"
+ },
+ "nobackground.early_repeats.s_2": {
+  "value": 174,
+  "lo": null,
+  "hi": null,
+  "definition": "their number"
+ },
+ "nobackground.early_repeats.s_3": {
+  "value": 49,
+  "lo": null,
+  "hi": null,
+  "definition": "their number"
+ },
+ "nobackground.early_repeats.s_4": {
+  "value": 174,
+  "lo": null,
+  "hi": null,
+  "definition": "their number"
+ },
+ "nobackground.early_repeats.s_5": {
+  "value": 54,
+  "lo": null,
+  "hi": null,
+  "definition": "their number"
+ },
+ "nobackground.share_of_early_repeats.all": {
+  "value": 0.10444,
+  "lo": null,
+  "hi": null,
+  "definition": "the same share, five machines together"
+ },
+ "nobackground.share_of_early_repeats.s_1": {
+  "value": 0.19291,
+  "lo": 0.17024,
+  "hi": 0.21702,
+  "definition": "share of the same-alarm stops within W that lie in strata in which no run reaches 60 s (no weight in the corrected ratio)"
+ },
+ "nobackground.share_of_early_repeats.s_1.A_066": {
+  "value": 0.77912,
+  "lo": 0.71742,
+  "hi": 0.83743,
+  "definition": "the same share for the stops of A_066 in s_1"
+ },
+ "nobackground.share_of_early_repeats.s_2": {
+  "value": 0.03766,
+  "lo": 0.0303,
+  "hi": 0.04574,
+  "definition": "share of the same-alarm stops within W that lie in strata in which no run reaches 60 s (no weight in the corrected ratio)"
+ },
+ "nobackground.share_of_early_repeats.s_3": {
+  "value": 0.08072,
+  "lo": 0.05,
+  "hi": 0.11476,
+  "definition": "share of the same-alarm stops within W that lie in strata in which no run reaches 60 s (no weight in the corrected ratio)"
+ },
+ "nobackground.share_of_early_repeats.s_4": {
+  "value": 0.05255,
+  "lo": 0.04086,
+  "hi": 0.06541,
+  "definition": "share of the same-alarm stops within W that lie in strata in which no run reaches 60 s (no weight in the corrected ratio)"
+ },
+ "nobackground.share_of_early_repeats.s_5": {
+  "value": 0.03466,
+  "lo": 0.02124,
+  "hi": 0.05149,
+  "definition": "share of the same-alarm stops within W that lie in strata in which no run reaches 60 s (no weight in the corrected ratio)"
+ },
+ "nobackground.share_of_strata.s_1": {
+  "value": 0.25748,
+  "lo": null,
+  "hi": null,
+  "definition": "share of strata in which no run reaches 60 s"
+ },
+ "nobackground.share_of_strata.s_2": {
+  "value": 0.24391,
+  "lo": null,
+  "hi": null,
+  "definition": "share of strata in which no run reaches 60 s"
+ },
+ "nobackground.share_of_strata.s_3": {
+  "value": 0.16857,
+  "lo": null,
+  "hi": null,
+  "definition": "share of strata in which no run reaches 60 s"
+ },
+ "nobackground.share_of_strata.s_4": {
+  "value": 0.26101,
+  "lo": null,
+  "hi": null,
+  "definition": "share of strata in which no run reaches 60 s"
+ },
+ "nobackground.share_of_strata.s_5": {
+  "value": 0.18746,
+  "lo": null,
+  "hi": null,
+  "definition": "share of strata in which no run reaches 60 s"
+ },
+ "ordinary.bins_summed.other.all": {
+  "value": 0.89763,
+  "lo": 0.81023,
+  "hi": 0.99305,
+  "definition": "ordinary ratio, 10-30 s, other alarm, 2.5-s bins summed, five machines together"
+ },
+ "ordinary.bins_summed.other.s_1": {
+  "value": 0.68471,
+  "lo": 0.52795,
+  "hi": 0.87928,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, other alarm, 2.5-s bins summed (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.bins_summed.other.s_2": {
+  "value": 0.61242,
+  "lo": 0.50965,
+  "hi": 0.72436,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, other alarm, 2.5-s bins summed (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.bins_summed.other.s_3": {
+  "value": 0.40226,
+  "lo": 0.24693,
+  "hi": 0.58191,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, other alarm, 2.5-s bins summed (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.bins_summed.other.s_4": {
+  "value": 1.40502,
+  "lo": 1.15871,
+  "hi": 1.68285,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, other alarm, 2.5-s bins summed (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.bins_summed.other.s_5": {
+  "value": 1.32703,
+  "lo": 1.04754,
+  "hi": 1.65024,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, other alarm, 2.5-s bins summed (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.bins_summed.same.all": {
+  "value": 3.34597,
+  "lo": 3.1038,
+  "hi": 3.61099,
+  "definition": "ordinary ratio, 10-30 s, same alarm, 2.5-s bins summed, five machines together"
+ },
+ "ordinary.bins_summed.same.s_1": {
+  "value": 3.47709,
+  "lo": 3.07487,
+  "hi": 3.95898,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, same alarm, 2.5-s bins summed (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.bins_summed.same.s_2": {
+  "value": 3.85964,
+  "lo": 3.31176,
+  "hi": 4.5226,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, same alarm, 2.5-s bins summed (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.bins_summed.same.s_3": {
+  "value": 1.362,
+  "lo": 1.06224,
+  "hi": 1.79893,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, same alarm, 2.5-s bins summed (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.bins_summed.same.s_4": {
+  "value": 3.76896,
+  "lo": 3.27844,
+  "hi": 4.3568,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, same alarm, 2.5-s bins summed (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.bins_summed.same.s_5": {
+  "value": 3.35571,
+  "lo": 2.92247,
+  "hi": 3.82777,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, same alarm, 2.5-s bins summed (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.one_bin.other.all": {
+  "value": 1.11564,
+  "lo": 1.0187,
+  "hi": 1.21762,
+  "definition": "ordinary ratio, 10-30 s, other alarm, one bin of 20 s, five machines together"
+ },
+ "ordinary.one_bin.other.s_1": {
+  "value": 0.83291,
+  "lo": 0.65912,
+  "hi": 1.03297,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, other alarm, one bin of 20 s (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.one_bin.other.s_2": {
+  "value": 0.76871,
+  "lo": 0.65878,
+  "hi": 0.89227,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, other alarm, one bin of 20 s (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.one_bin.other.s_3": {
+  "value": 0.45069,
+  "lo": 0.28036,
+  "hi": 0.64315,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, other alarm, one bin of 20 s (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.one_bin.other.s_4": {
+  "value": 1.81788,
+  "lo": 1.54835,
+  "hi": 2.10488,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, other alarm, one bin of 20 s (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.one_bin.other.s_5": {
+  "value": 1.58071,
+  "lo": 1.29683,
+  "hi": 1.89965,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, other alarm, one bin of 20 s (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.one_bin.same.all": {
+  "value": 4.07212,
+  "lo": 3.82865,
+  "hi": 4.33628,
+  "definition": "ordinary ratio, 10-30 s, same alarm, one bin of 20 s, five machines together"
+ },
+ "ordinary.one_bin.same.s_1": {
+  "value": 4.60949,
+  "lo": 4.17536,
+  "hi": 5.11146,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, same alarm, one bin of 20 s (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.one_bin.same.s_2": {
+  "value": 4.6223,
+  "lo": 4.10958,
+  "hi": 5.2153,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, same alarm, one bin of 20 s (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.one_bin.same.s_3": {
+  "value": 2.04772,
+  "lo": 1.63778,
+  "hi": 2.59177,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, same alarm, one bin of 20 s (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.one_bin.same.s_4": {
+  "value": 3.93226,
+  "lo": 3.43567,
+  "hi": 4.51503,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, same alarm, one bin of 20 s (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.one_bin.same.s_5": {
+  "value": 3.40314,
+  "lo": 2.96763,
+  "hi": 3.87832,
+  "definition": "ordinary ratio, Equation (1), 10-30 s, same alarm, one bin of 20 s (the weight w depends on the length of the interval, so the two versions differ)"
+ },
+ "ordinary.window.s_1": {
+  "value": 20,
+  "lo": 20,
+  "hi": 22.5,
+  "definition": "window (s) by the same rule from the ordinary ratio"
+ },
+ "ordinary.window.s_2": {
+  "value": 35,
+  "lo": 25,
+  "hi": 37.5,
+  "definition": "window (s) by the same rule from the ordinary ratio"
+ },
+ "ordinary.window.s_3": {
+  "value": 15,
+  "lo": 12.5,
+  "hi": 17.5,
+  "definition": "window (s) by the same rule from the ordinary ratio"
+ },
+ "ordinary.window.s_4": {
+  "value": 32.5,
+  "lo": 25,
+  "hi": 45,
+  "definition": "window (s) by the same rule from the ordinary ratio"
+ },
+ "ordinary.window.s_5": {
+  "value": 27.5,
+  "lo": 25,
+  "hi": 30,
+  "definition": "window (s) by the same rule from the ordinary ratio"
+ },
+ "pairs_of_runs.other.2_to_4.all": {
+  "value": 1.75592,
+  "lo": 1.56532,
+  "hi": 1.94533,
+  "definition": "corrected ratio at 10-30 s, other alarm, 2-4 apart within the stratum, five machines together"
+ },
+ "pairs_of_runs.other.2_to_4.s_1": {
+  "value": 1.32992,
+  "lo": 1.02455,
+  "hi": 1.6617,
+  "definition": "corrected ratio at 10-30 s, other alarm, 2-4 apart within the stratum"
+ },
+ "pairs_of_runs.other.2_to_4.s_2": {
+  "value": 1.38083,
+  "lo": 1.09213,
+  "hi": 1.69962,
+  "definition": "corrected ratio at 10-30 s, other alarm, 2-4 apart within the stratum"
+ },
+ "pairs_of_runs.other.2_to_4.s_3": {
+  "value": 0.73851,
+  "lo": 0.40472,
+  "hi": 1.16737,
+  "definition": "corrected ratio at 10-30 s, other alarm, 2-4 apart within the stratum"
+ },
+ "pairs_of_runs.other.2_to_4.s_4": {
+  "value": 2.82977,
+  "lo": 2.29691,
+  "hi": 3.41093,
+  "definition": "corrected ratio at 10-30 s, other alarm, 2-4 apart within the stratum"
+ },
+ "pairs_of_runs.other.2_to_4.s_5": {
+  "value": 2.14257,
+  "lo": 1.68772,
+  "hi": 2.69499,
+  "definition": "corrected ratio at 10-30 s, other alarm, 2-4 apart within the stratum"
+ },
+ "pairs_of_runs.other.5_or_more.all": {
+  "value": 1.59064,
+  "lo": 1.41843,
+  "hi": 1.76624,
+  "definition": "corrected ratio at 10-30 s, other alarm, 5 or more apart within the stratum, five machines together"
+ },
+ "pairs_of_runs.other.5_or_more.s_1": {
+  "value": 0.97155,
+  "lo": 0.75761,
+  "hi": 1.1882,
+  "definition": "corrected ratio at 10-30 s, other alarm, 5 or more apart within the stratum"
+ },
+ "pairs_of_runs.other.5_or_more.s_2": {
+  "value": 1.26255,
+  "lo": 0.97913,
+  "hi": 1.57193,
+  "definition": "corrected ratio at 10-30 s, other alarm, 5 or more apart within the stratum"
+ },
+ "pairs_of_runs.other.5_or_more.s_3": {
+  "value": 0.79095,
+  "lo": 0.40243,
+  "hi": 1.27399,
+  "definition": "corrected ratio at 10-30 s, other alarm, 5 or more apart within the stratum"
+ },
+ "pairs_of_runs.other.5_or_more.s_4": {
+  "value": 3.46435,
+  "lo": 2.81872,
+  "hi": 4.2205,
+  "definition": "corrected ratio at 10-30 s, other alarm, 5 or more apart within the stratum"
+ },
+ "pairs_of_runs.other.5_or_more.s_5": {
+  "value": 1.87111,
+  "lo": 1.48707,
+  "hi": 2.31057,
+  "definition": "corrected ratio at 10-30 s, other alarm, 5 or more apart within the stratum"
+ },
+ "pairs_of_runs.other.all.all": {
+  "value": 1.65009,
+  "lo": 1.50746,
+  "hi": 1.78905,
+  "definition": "corrected ratio at 10-30 s, other alarm, all pairs within the stratum, five machines together"
+ },
+ "pairs_of_runs.other.all.s_1": {
+  "value": 1.09835,
+  "lo": 0.909,
+  "hi": 1.30052,
+  "definition": "corrected ratio at 10-30 s, other alarm, all pairs within the stratum"
+ },
+ "pairs_of_runs.other.all.s_2": {
+  "value": 1.31893,
+  "lo": 1.10898,
+  "hi": 1.52686,
+  "definition": "corrected ratio at 10-30 s, other alarm, all pairs within the stratum"
+ },
+ "pairs_of_runs.other.all.s_3": {
+  "value": 0.79761,
+  "lo": 0.49432,
+  "hi": 1.17208,
+  "definition": "corrected ratio at 10-30 s, other alarm, all pairs within the stratum"
+ },
+ "pairs_of_runs.other.all.s_4": {
+  "value": 2.96338,
+  "lo": 2.51626,
+  "hi": 3.47261,
+  "definition": "corrected ratio at 10-30 s, other alarm, all pairs within the stratum"
+ },
+ "pairs_of_runs.other.all.s_5": {
+  "value": 2.05915,
+  "lo": 1.69663,
+  "hi": 2.48426,
+  "definition": "corrected ratio at 10-30 s, other alarm, all pairs within the stratum"
+ },
+ "pairs_of_runs.other.neighbours.all": {
+  "value": 1.63978,
+  "lo": 1.42894,
+  "hi": 1.86604,
+  "definition": "corrected ratio at 10-30 s, other alarm, neighbours within the stratum, five machines together"
+ },
+ "pairs_of_runs.other.neighbours.s_1": {
+  "value": 1.2048,
+  "lo": 0.8995,
+  "hi": 1.58822,
+  "definition": "corrected ratio at 10-30 s, other alarm, neighbours within the stratum"
+ },
+ "pairs_of_runs.other.neighbours.s_2": {
+  "value": 1.3169,
+  "lo": 1.00364,
+  "hi": 1.65814,
+  "definition": "corrected ratio at 10-30 s, other alarm, neighbours within the stratum"
+ },
+ "pairs_of_runs.other.neighbours.s_3": {
+  "value": 0.88255,
+  "lo": 0.42785,
+  "hi": 1.49278,
+  "definition": "corrected ratio at 10-30 s, other alarm, neighbours within the stratum"
+ },
+ "pairs_of_runs.other.neighbours.s_4": {
+  "value": 2.4324,
+  "lo": 1.92302,
+  "hi": 3.0459,
+  "definition": "corrected ratio at 10-30 s, other alarm, neighbours within the stratum"
+ },
+ "pairs_of_runs.other.neighbours.s_5": {
+  "value": 2.45798,
+  "lo": 1.82633,
+  "hi": 3.28779,
+  "definition": "corrected ratio at 10-30 s, other alarm, neighbours within the stratum"
+ },
+ "pairs_of_runs.same.2_to_4.all": {
+  "value": 4.23595,
+  "lo": 3.97941,
+  "hi": 4.48446,
+  "definition": "corrected ratio at 10-30 s, same alarm, 2-4 apart within the stratum, five machines together"
+ },
+ "pairs_of_runs.same.2_to_4.s_1": {
+  "value": 4.53119,
+  "lo": 4.15993,
+  "hi": 4.9364,
+  "definition": "corrected ratio at 10-30 s, same alarm, 2-4 apart within the stratum"
+ },
+ "pairs_of_runs.same.2_to_4.s_2": {
+  "value": 5.65315,
+  "lo": 4.86264,
+  "hi": 6.58461,
+  "definition": "corrected ratio at 10-30 s, same alarm, 2-4 apart within the stratum"
+ },
+ "pairs_of_runs.same.2_to_4.s_3": {
+  "value": 4.18386,
+  "lo": 3.22785,
+  "hi": 5.43081,
+  "definition": "corrected ratio at 10-30 s, same alarm, 2-4 apart within the stratum"
+ },
+ "pairs_of_runs.same.2_to_4.s_4": {
+  "value": 3.55727,
+  "lo": 3.02461,
+  "hi": 4.16665,
+  "definition": "corrected ratio at 10-30 s, same alarm, 2-4 apart within the stratum"
+ },
+ "pairs_of_runs.same.2_to_4.s_5": {
+  "value": 3.60614,
+  "lo": 3.11844,
+  "hi": 4.1341,
+  "definition": "corrected ratio at 10-30 s, same alarm, 2-4 apart within the stratum"
+ },
+ "pairs_of_runs.same.5_or_more.all": {
+  "value": 4.63818,
+  "lo": 4.30278,
+  "hi": 4.98305,
+  "definition": "corrected ratio at 10-30 s, same alarm, 5 or more apart within the stratum, five machines together"
+ },
+ "pairs_of_runs.same.5_or_more.s_1": {
+  "value": 5.39755,
+  "lo": 4.88362,
+  "hi": 5.94974,
+  "definition": "corrected ratio at 10-30 s, same alarm, 5 or more apart within the stratum"
+ },
+ "pairs_of_runs.same.5_or_more.s_2": {
+  "value": 6.05297,
+  "lo": 5.24737,
+  "hi": 6.99266,
+  "definition": "corrected ratio at 10-30 s, same alarm, 5 or more apart within the stratum"
+ },
+ "pairs_of_runs.same.5_or_more.s_3": {
+  "value": 2.35934,
+  "lo": 1.79083,
+  "hi": 3.2866,
+  "definition": "corrected ratio at 10-30 s, same alarm, 5 or more apart within the stratum"
+ },
+ "pairs_of_runs.same.5_or_more.s_4": {
+  "value": 4.05808,
+  "lo": 3.34514,
+  "hi": 4.8462,
+  "definition": "corrected ratio at 10-30 s, same alarm, 5 or more apart within the stratum"
+ },
+ "pairs_of_runs.same.5_or_more.s_5": {
+  "value": 3.1527,
+  "lo": 2.68477,
+  "hi": 3.68322,
+  "definition": "corrected ratio at 10-30 s, same alarm, 5 or more apart within the stratum"
+ },
+ "pairs_of_runs.same.all.all": {
+  "value": 4.63036,
+  "lo": 4.34819,
+  "hi": 4.92996,
+  "definition": "corrected ratio at 10-30 s, same alarm, all pairs within the stratum, five machines together"
+ },
+ "pairs_of_runs.same.all.s_1": {
+  "value": 5.32641,
+  "lo": 4.8631,
+  "hi": 5.82465,
+  "definition": "corrected ratio at 10-30 s, same alarm, all pairs within the stratum"
+ },
+ "pairs_of_runs.same.all.s_2": {
+  "value": 5.94411,
+  "lo": 5.26734,
+  "hi": 6.70873,
+  "definition": "corrected ratio at 10-30 s, same alarm, all pairs within the stratum"
+ },
+ "pairs_of_runs.same.all.s_3": {
+  "value": 3.28599,
+  "lo": 2.57223,
+  "hi": 4.27076,
+  "definition": "corrected ratio at 10-30 s, same alarm, all pairs within the stratum"
+ },
+ "pairs_of_runs.same.all.s_4": {
+  "value": 3.91663,
+  "lo": 3.35666,
+  "hi": 4.53211,
+  "definition": "corrected ratio at 10-30 s, same alarm, all pairs within the stratum"
+ },
+ "pairs_of_runs.same.all.s_5": {
+  "value": 3.37776,
+  "lo": 2.93412,
+  "hi": 3.88208,
+  "definition": "corrected ratio at 10-30 s, same alarm, all pairs within the stratum"
+ },
+ "pairs_of_runs.same.neighbours.all": {
+  "value": 5.43243,
+  "lo": 5.06613,
+  "hi": 5.81203,
+  "definition": "corrected ratio at 10-30 s, same alarm, neighbours within the stratum, five machines together"
+ },
+ "pairs_of_runs.same.neighbours.s_1": {
+  "value": 6.56057,
+  "lo": 5.92701,
+  "hi": 7.27948,
+  "definition": "corrected ratio at 10-30 s, same alarm, neighbours within the stratum"
+ },
+ "pairs_of_runs.same.neighbours.s_2": {
+  "value": 6.1004,
+  "lo": 4.96839,
+  "hi": 7.48586,
+  "definition": "corrected ratio at 10-30 s, same alarm, neighbours within the stratum"
+ },
+ "pairs_of_runs.same.neighbours.s_3": {
+  "value": 4.91521,
+  "lo": 3.88061,
+  "hi": 6.24331,
+  "definition": "corrected ratio at 10-30 s, same alarm, neighbours within the stratum"
+ },
+ "pairs_of_runs.same.neighbours.s_4": {
+  "value": 4.00944,
+  "lo": 3.19803,
+  "hi": 4.83881,
+  "definition": "corrected ratio at 10-30 s, same alarm, neighbours within the stratum"
+ },
+ "pairs_of_runs.same.neighbours.s_5": {
+  "value": 4.43543,
+  "lo": 3.76236,
+  "hi": 5.21252,
+  "definition": "corrected ratio at 10-30 s, same alarm, neighbours within the stratum"
+ },
+ "randomgroups.found_group.h1": {
+  "value": 1.49742,
+  "lo": 0.96345,
+  "hi": 2.09211,
+  "definition": "the same with the group of the paper treated as one alarm; found on second half, applied to first"
+ },
+ "randomgroups.found_group.h2": {
+  "value": 1.16559,
+  "lo": 0.74958,
+  "hi": 1.69184,
+  "definition": "the same with the group of the paper treated as one alarm; found on first half, applied to second"
+ },
+ "randomgroups.random_median.h1": {
+  "value": 2.82439,
+  "lo": 2.26661,
+  "hi": 3.32628,
+  "definition": "the same with random groups of 7 alarms, drawn without replacement with probability proportional to the number of runs after the alarm in the half in which the group was found; median of 200 draws, lo and hi: 5th and 95th percentiles"
+ },
+ "randomgroups.random_median.h2": {
+  "value": 1.99241,
+  "lo": 1.4994,
+  "hi": 2.38947,
+  "definition": "the same with random groups of 8 alarms, drawn without replacement with probability proportional to the number of runs after the alarm in the half in which the group was found; median of 200 draws, lo and hi: 5th and 95th percentiles"
+ },
+ "randomgroups.separate.h1": {
+  "value": 3.01721,
+  "lo": 2.3746,
+  "hi": 3.72522,
+  "definition": "other-alarm ratio at 10-30 s in s_4, separate alarms; found on second half, applied to first"
+ },
+ "randomgroups.separate.h2": {
+  "value": 2.91936,
+  "lo": 2.30303,
+  "hi": 3.64747,
+  "definition": "other-alarm ratio at 10-30 s in s_4, separate alarms; found on first half, applied to second"
+ },
+ "randomgroups.share_of_draws_at_or_below_found.h1": {
+  "value": 0,
+  "lo": null,
+  "hi": null,
+  "definition": "share of random groups with a ratio not above that of the group of the paper"
+ },
+ "randomgroups.share_of_draws_at_or_below_found.h2": {
+  "value": 0,
+  "lo": null,
+  "hi": null,
+  "definition": "share of random groups with a ratio not above that of the group of the paper"
+ },
+ "s5.days_without_records": {
+  "value": 145,
+  "lo": null,
+  "hi": null,
+  "definition": "days without any record between them"
+ },
+ "s5.first_day_after_break": {
+  "value": "2021-03-22",
+  "lo": null,
+  "hi": null,
+  "definition": "first day with records after it"
+ },
+ "s5.last_day_before_break": {
+  "value": "2020-10-27",
+  "lo": null,
+  "hi": null,
+  "definition": "last day with records before the longest break in the log of s_5"
+ },
+ "s5.rate_10_30.A_101.after": {
+  "value": 0.13132,
+  "lo": null,
+  "hi": null,
+  "definition": "same-alarm stops per min of run time at 10-30 s, after the break, runs: A_101"
+ },
+ "s5.rate_10_30.A_101.before": {
+  "value": 0.481,
+  "lo": null,
+  "hi": null,
+  "definition": "same-alarm stops per min of run time at 10-30 s, before the break, runs: A_101"
+ },
+ "s5.rate_10_30.all.after": {
+  "value": 0.18526,
+  "lo": null,
+  "hi": null,
+  "definition": "same-alarm stops per min of run time at 10-30 s, after the break, runs: all"
+ },
+ "s5.rate_10_30.all.before": {
+  "value": 0.3511,
+  "lo": null,
+  "hi": null,
+  "definition": "same-alarm stops per min of run time at 10-30 s, before the break, runs: all"
+ },
+ "s5.rate_10_30.all_but_A_101.after": {
+  "value": 0.33634,
+  "lo": null,
+  "hi": null,
+  "definition": "same-alarm stops per min of run time at 10-30 s, after the break, runs: all_but_A_101"
+ },
+ "s5.rate_10_30.all_but_A_101.before": {
+  "value": 0.1057,
+  "lo": null,
+  "hi": null,
+  "definition": "same-alarm stops per min of run time at 10-30 s, before the break, runs: all_but_A_101"
+ },
+ "s5.rate_60_300.A_101.after": {
+  "value": 0.09945,
+  "lo": null,
+  "hi": null,
+  "definition": "the same at 60-300 s"
+ },
+ "s5.rate_60_300.A_101.before": {
+  "value": 0.07653,
+  "lo": null,
+  "hi": null,
+  "definition": "the same at 60-300 s"
+ },
+ "s5.rate_60_300.all.after": {
+  "value": 0.08241,
+  "lo": null,
+  "hi": null,
+  "definition": "the same at 60-300 s"
+ },
+ "s5.rate_60_300.all.before": {
+  "value": 0.05383,
+  "lo": null,
+  "hi": null,
+  "definition": "the same at 60-300 s"
+ },
+ "s5.rate_60_300.all_but_A_101.after": {
+  "value": 0.03244,
+  "lo": null,
+  "hi": null,
+  "definition": "the same at 60-300 s"
+ },
+ "s5.rate_60_300.all_but_A_101.before": {
+  "value": 0.01947,
+  "lo": null,
+  "hi": null,
+  "definition": "the same at 60-300 s"
+ },
+ "s5.ratio.A_101.after": {
+  "value": 1.18916,
+  "lo": 0.96246,
+  "hi": 1.47099,
+  "definition": "corrected same-alarm ratio at 10-30 s in s_5, after the break, runs: A_101"
+ },
+ "s5.ratio.A_101.before": {
+  "value": 6.18682,
+  "lo": 5.14925,
+  "hi": 7.49142,
+  "definition": "corrected same-alarm ratio at 10-30 s in s_5, before the break, runs: A_101"
+ },
+ "s5.ratio.all.after": {
+  "value": 1.65083,
+  "lo": 1.38332,
+  "hi": 1.96594,
+  "definition": "corrected same-alarm ratio at 10-30 s in s_5, after the break, runs: all"
+ },
+ "s5.ratio.all.before": {
+  "value": 6.0052,
+  "lo": 5.12945,
+  "hi": 7.12855,
+  "definition": "corrected same-alarm ratio at 10-30 s in s_5, before the break, runs: all"
+ },
+ "s5.ratio.all_but_A_101.after": {
+  "value": 7.77363,
+  "lo": 5.72246,
+  "hi": 10.59054,
+  "definition": "corrected same-alarm ratio at 10-30 s in s_5, after the break, runs: all_but_A_101"
+ },
+ "s5.ratio.all_but_A_101.before": {
+  "value": 4.47663,
+  "lo": 2.82021,
+  "hi": 6.54307,
+  "definition": "corrected same-alarm ratio at 10-30 s in s_5, before the break, runs: all_but_A_101"
+ },
+ "s5.share_of_runs_after_A_101.after": {
+  "value": 0.66752,
+  "lo": null,
+  "hi": null,
+  "definition": "share of the runs that follow A_101, after the break"
+ },
+ "s5.share_of_runs_after_A_101.before": {
+  "value": 0.60009,
+  "lo": null,
+  "hi": null,
+  "definition": "share of the runs that follow A_101, before the break"
+ },
+ "s5.window.A_101.after": {
+  "value": 12.5,
+  "lo": 12.5,
+  "hi": 15,
+  "definition": "window (s) in s_5, after the break, runs: A_101"
+ },
+ "s5.window.A_101.before": {
+  "value": 37.5,
+  "lo": 35,
+  "hi": 42.5,
+  "definition": "window (s) in s_5, before the break, runs: A_101"
+ },
+ "s5.window.all.after": {
+  "value": 17.5,
+  "lo": 12.5,
+  "hi": 20,
+  "definition": "window (s) in s_5, after the break, runs: all"
+ },
+ "s5.window.all.before": {
+  "value": 35,
+  "lo": 32.5,
+  "hi": 40,
+  "definition": "window (s) in s_5, before the break, runs: all"
+ },
+ "s5.window.all_but_A_101.after": {
+  "value": 40,
+  "lo": 35,
+  "hi": 62.5,
+  "definition": "window (s) in s_5, after the break, runs: all_but_A_101"
+ },
+ "s5.window.all_but_A_101.before": {
+  "value": 25,
+  "lo": 17.5,
+  "hi": 30,
+  "definition": "window (s) in s_5, before the break, runs: all_but_A_101"
+ },
+ "sim_a.corrected.16_runs": {
+  "value": 4.99533,
+  "lo": 4.86932,
+  "hi": 5.12465,
+  "definition": "corrected ratio at 10-30 s, fixed day length of 2.3 h, 2,500 strata, true ratio 5 in the first 30 s; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_a.corrected.4_runs": {
+  "value": 5.00639,
+  "lo": 4.70685,
+  "hi": 5.2712,
+  "definition": "corrected ratio at 10-30 s, fixed day length of 0.44 h, 2,500 strata, true ratio 5 in the first 30 s; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_a.corrected.54_runs": {
+  "value": 4.99702,
+  "lo": 4.92581,
+  "hi": 5.07265,
+  "definition": "corrected ratio at 10-30 s, fixed day length of 8.0 h, 2,500 strata, true ratio 5 in the first 30 s; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_a.corrected.8_runs": {
+  "value": 5.00971,
+  "lo": 4.8156,
+  "hi": 5.17291,
+  "definition": "corrected ratio at 10-30 s, fixed day length of 1.05 h, 2,500 strata, true ratio 5 in the first 30 s; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_a.ordinary.16_runs": {
+  "value": 4.80641,
+  "lo": 4.70449,
+  "hi": 4.92516,
+  "definition": "ordinary ratio at 10-30 s, fixed day length of 2.3 h, 2,500 strata, true ratio 5 in the first 30 s; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_a.ordinary.4_runs": {
+  "value": 4.18635,
+  "lo": 3.97363,
+  "hi": 4.39502,
+  "definition": "ordinary ratio at 10-30 s, fixed day length of 0.44 h, 2,500 strata, true ratio 5 in the first 30 s; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_a.ordinary.54_runs": {
+  "value": 4.94228,
+  "lo": 4.86568,
+  "hi": 5.01114,
+  "definition": "ordinary ratio at 10-30 s, fixed day length of 8.0 h, 2,500 strata, true ratio 5 in the first 30 s; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_a.ordinary.8_runs": {
+  "value": 4.60992,
+  "lo": 4.43699,
+  "hi": 4.78426,
+  "definition": "ordinary ratio at 10-30 s, fixed day length of 1.05 h, 2,500 strata, true ratio 5 in the first 30 s; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_a.runs_per_stratum.16_runs": {
+  "value": 16.2168,
+  "lo": 15.71754,
+  "hi": 16.81582,
+  "definition": "mean number of runs per stratum, fixed day length of 2.3 h, 2,500 strata, true ratio 5 in the first 30 s; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_a.runs_per_stratum.4_runs": {
+  "value": 3.9384,
+  "lo": 3.84818,
+  "hi": 4.05766,
+  "definition": "mean number of runs per stratum, fixed day length of 0.44 h, 2,500 strata, true ratio 5 in the first 30 s; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_a.runs_per_stratum.54_runs": {
+  "value": 54.0092,
+  "lo": 52.40226,
+  "hi": 55.5172,
+  "definition": "mean number of runs per stratum, fixed day length of 8.0 h, 2,500 strata, true ratio 5 in the first 30 s; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_a.runs_per_stratum.8_runs": {
+  "value": 7.9676,
+  "lo": 7.72516,
+  "hi": 8.21202,
+  "definition": "mean number of runs per stratum, fixed day length of 1.05 h, 2,500 strata, true ratio 5 in the first 30 s; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.fall.10min_per_100min.1day": {
+  "value": 0.75187,
+  "lo": 0.7129,
+  "hi": 0.80379,
+  "definition": "ratio at 30-60 s over that at 5-10 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 1 day; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.fall.10min_per_100min.1h": {
+  "value": 0.8199,
+  "lo": 0.76973,
+  "hi": 0.87428,
+  "definition": "ratio at 30-60 s over that at 5-10 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 1 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.fall.10min_per_100min.30min": {
+  "value": 0.84844,
+  "lo": 0.79757,
+  "hi": 0.90822,
+  "definition": "ratio at 30-60 s over that at 5-10 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 30 min; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.fall.10min_per_100min.4h": {
+  "value": 0.76575,
+  "lo": 0.72083,
+  "hi": 0.81751,
+  "definition": "ratio at 30-60 s over that at 5-10 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 4 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.fall.3min_per_60min.1day": {
+  "value": 0.62074,
+  "lo": 0.57145,
+  "hi": 0.67137,
+  "definition": "ratio at 30-60 s over that at 5-10 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 1 day; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.fall.3min_per_60min.1h": {
+  "value": 0.65572,
+  "lo": 0.59894,
+  "hi": 0.71555,
+  "definition": "ratio at 30-60 s over that at 5-10 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 1 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.fall.3min_per_60min.30min": {
+  "value": 0.67784,
+  "lo": 0.61448,
+  "hi": 0.74878,
+  "definition": "ratio at 30-60 s over that at 5-10 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 30 min; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.fall.3min_per_60min.4h": {
+  "value": 0.62649,
+  "lo": 0.57685,
+  "hi": 0.68289,
+  "definition": "ratio at 30-60 s over that at 5-10 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 4 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.peak_bin.10min_per_100min.1day": {
+  "value": 0,
+  "lo": 0,
+  "hi": 7.5,
+  "definition": "left edge of the bin with the highest smoothed ratio (s), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 1 day; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.peak_bin.10min_per_100min.1h": {
+  "value": 2.5,
+  "lo": 0,
+  "hi": 12.5,
+  "definition": "left edge of the bin with the highest smoothed ratio (s), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 1 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.peak_bin.10min_per_100min.30min": {
+  "value": 2.5,
+  "lo": 0,
+  "hi": 17.5,
+  "definition": "left edge of the bin with the highest smoothed ratio (s), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 30 min; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.peak_bin.10min_per_100min.4h": {
+  "value": 0,
+  "lo": 0,
+  "hi": 7.5,
+  "definition": "left edge of the bin with the highest smoothed ratio (s), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 4 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.peak_bin.3min_per_60min.1day": {
+  "value": 0,
+  "lo": 0,
+  "hi": 5,
+  "definition": "left edge of the bin with the highest smoothed ratio (s), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 1 day; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.peak_bin.3min_per_60min.1h": {
+  "value": 0,
+  "lo": 0,
+  "hi": 7.5,
+  "definition": "left edge of the bin with the highest smoothed ratio (s), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 1 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.peak_bin.3min_per_60min.30min": {
+  "value": 0,
+  "lo": 0,
+  "hi": 7.5,
+  "definition": "left edge of the bin with the highest smoothed ratio (s), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 30 min; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.peak_bin.3min_per_60min.4h": {
+  "value": 0,
+  "lo": 0,
+  "hi": 5,
+  "definition": "left edge of the bin with the highest smoothed ratio (s), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 4 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.ratio.10min_per_100min.1day": {
+  "value": 3.05808,
+  "lo": 2.96655,
+  "hi": 3.18344,
+  "definition": "corrected ratio at 10-30 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 1 day; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.ratio.10min_per_100min.1h": {
+  "value": 2.19797,
+  "lo": 2.11506,
+  "hi": 2.30698,
+  "definition": "corrected ratio at 10-30 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 1 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.ratio.10min_per_100min.30min": {
+  "value": 1.91873,
+  "lo": 1.83021,
+  "hi": 2.00493,
+  "definition": "corrected ratio at 10-30 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 30 min; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.ratio.10min_per_100min.4h": {
+  "value": 2.84688,
+  "lo": 2.75064,
+  "hi": 2.9735,
+  "definition": "corrected ratio at 10-30 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 4 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.ratio.3min_per_60min.1day": {
+  "value": 3.76423,
+  "lo": 3.56744,
+  "hi": 3.94363,
+  "definition": "corrected ratio at 10-30 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 1 day; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.ratio.3min_per_60min.1h": {
+  "value": 3.07007,
+  "lo": 2.92173,
+  "hi": 3.22535,
+  "definition": "corrected ratio at 10-30 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 1 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.ratio.3min_per_60min.30min": {
+  "value": 2.80316,
+  "lo": 2.6552,
+  "hi": 2.94747,
+  "definition": "corrected ratio at 10-30 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 30 min; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.ratio.3min_per_60min.4h": {
+  "value": 3.60591,
+  "lo": 3.431,
+  "hi": 3.7884,
+  "definition": "corrected ratio at 10-30 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 4 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.rise.10min_per_100min.1day": {
+  "value": 0.97414,
+  "lo": 0.9058,
+  "hi": 1.04775,
+  "definition": "ratio at 5-10 s over that at 0-5 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 1 day; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.rise.10min_per_100min.1h": {
+  "value": 0.98091,
+  "lo": 0.91852,
+  "hi": 1.06374,
+  "definition": "ratio at 5-10 s over that at 0-5 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 1 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.rise.10min_per_100min.30min": {
+  "value": 0.98759,
+  "lo": 0.91054,
+  "hi": 1.07655,
+  "definition": "ratio at 5-10 s over that at 0-5 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 30 min; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.rise.10min_per_100min.4h": {
+  "value": 0.97587,
+  "lo": 0.90518,
+  "hi": 1.05773,
+  "definition": "ratio at 5-10 s over that at 0-5 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 4 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.rise.3min_per_60min.1day": {
+  "value": 0.94656,
+  "lo": 0.83996,
+  "hi": 1.05243,
+  "definition": "ratio at 5-10 s over that at 0-5 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 1 day; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.rise.3min_per_60min.1h": {
+  "value": 0.95113,
+  "lo": 0.84782,
+  "hi": 1.06603,
+  "definition": "ratio at 5-10 s over that at 0-5 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 1 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.rise.3min_per_60min.30min": {
+  "value": 0.95707,
+  "lo": 0.84594,
+  "hi": 1.07464,
+  "definition": "ratio at 5-10 s over that at 0-5 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 30 min; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.rise.3min_per_60min.4h": {
+  "value": 0.94911,
+  "lo": 0.83657,
+  "hi": 1.05639,
+  "definition": "ratio at 5-10 s over that at 0-5 s, no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 4 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.share_peak_from_5s.10min_per_100min.1day": {
+  "value": 0.255,
+  "lo": null,
+  "hi": null,
+  "definition": "share of logs whose peak bin begins at 5 s or later (200 logs), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 1 day"
+ },
+ "sim_b.share_peak_from_5s.10min_per_100min.1h": {
+  "value": 0.38,
+  "lo": null,
+  "hi": null,
+  "definition": "share of logs whose peak bin begins at 5 s or later (200 logs), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 1 h"
+ },
+ "sim_b.share_peak_from_5s.10min_per_100min.30min": {
+  "value": 0.45,
+  "lo": null,
+  "hi": null,
+  "definition": "share of logs whose peak bin begins at 5 s or later (200 logs), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 30 min"
+ },
+ "sim_b.share_peak_from_5s.10min_per_100min.4h": {
+  "value": 0.265,
+  "lo": null,
+  "hi": null,
+  "definition": "share of logs whose peak bin begins at 5 s or later (200 logs), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 4 h"
+ },
+ "sim_b.share_peak_from_5s.3min_per_60min.1day": {
+  "value": 0.15,
+  "lo": null,
+  "hi": null,
+  "definition": "share of logs whose peak bin begins at 5 s or later (200 logs), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 1 day"
+ },
+ "sim_b.share_peak_from_5s.3min_per_60min.1h": {
+  "value": 0.205,
+  "lo": null,
+  "hi": null,
+  "definition": "share of logs whose peak bin begins at 5 s or later (200 logs), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 1 h"
+ },
+ "sim_b.share_peak_from_5s.3min_per_60min.30min": {
+  "value": 0.24,
+  "lo": null,
+  "hi": null,
+  "definition": "share of logs whose peak bin begins at 5 s or later (200 logs), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 30 min"
+ },
+ "sim_b.share_peak_from_5s.3min_per_60min.4h": {
+  "value": 0.15,
+  "lo": null,
+  "hi": null,
+  "definition": "share of logs whose peak bin begins at 5 s or later (200 logs), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 4 h"
+ },
+ "sim_b.share_with_window.10min_per_100min.1day": {
+  "value": 1,
+  "lo": null,
+  "hi": null,
+  "definition": "share of logs with a window above 0 (200 logs), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 1 day"
+ },
+ "sim_b.share_with_window.10min_per_100min.1h": {
+  "value": 1,
+  "lo": null,
+  "hi": null,
+  "definition": "share of logs with a window above 0 (200 logs), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 1 h"
+ },
+ "sim_b.share_with_window.10min_per_100min.30min": {
+  "value": 0.87,
+  "lo": null,
+  "hi": null,
+  "definition": "share of logs with a window above 0 (200 logs), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 30 min"
+ },
+ "sim_b.share_with_window.10min_per_100min.4h": {
+  "value": 1,
+  "lo": null,
+  "hi": null,
+  "definition": "share of logs with a window above 0 (200 logs), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 4 h"
+ },
+ "sim_b.share_with_window.3min_per_60min.1day": {
+  "value": 1,
+  "lo": null,
+  "hi": null,
+  "definition": "share of logs with a window above 0 (200 logs), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 1 day"
+ },
+ "sim_b.share_with_window.3min_per_60min.1h": {
+  "value": 1,
+  "lo": null,
+  "hi": null,
+  "definition": "share of logs with a window above 0 (200 logs), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 1 h"
+ },
+ "sim_b.share_with_window.3min_per_60min.30min": {
+  "value": 1,
+  "lo": null,
+  "hi": null,
+  "definition": "share of logs with a window above 0 (200 logs), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 30 min"
+ },
+ "sim_b.share_with_window.3min_per_60min.4h": {
+  "value": 1,
+  "lo": null,
+  "hi": null,
+  "definition": "share of logs with a window above 0 (200 logs), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 4 h"
+ },
+ "sim_b.window.10min_per_100min.1day": {
+  "value": 67.5,
+  "lo": 62.5,
+  "hi": 75,
+  "definition": "window (s), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 1 day; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.window.10min_per_100min.1h": {
+  "value": 35,
+  "lo": 27.5,
+  "hi": 45,
+  "definition": "window (s), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 1 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.window.10min_per_100min.30min": {
+  "value": 10,
+  "lo": 0,
+  "hi": 22.5,
+  "definition": "window (s), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 30 min; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.window.10min_per_100min.4h": {
+  "value": 62.5,
+  "lo": 57.5,
+  "hi": 70,
+  "definition": "window (s), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 10 min on average, 100 min apart on average; strata of 4 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.window.3min_per_60min.1day": {
+  "value": 67.5,
+  "lo": 60,
+  "hi": 75,
+  "definition": "window (s), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 1 day; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.window.3min_per_60min.1h": {
+  "value": 55,
+  "lo": 47.5,
+  "hi": 62.5,
+  "definition": "window (s), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 1 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.window.3min_per_60min.30min": {
+  "value": 50,
+  "lo": 42.5,
+  "hi": 57.5,
+  "definition": "window (s), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 30 min; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_b.window.3min_per_60min.4h": {
+  "value": 65,
+  "lo": 57.5,
+  "hi": 72.5,
+  "definition": "window (s), no effect of the restart, 1 stop per min in bad spells and 1 per 20 min otherwise, 300 days of 8 h; bad spells of 3 min on average, 60 min apart on average; strata of 4 h; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.corrected.frequent.n16": {
+  "value": 0.99916,
+  "lo": 0.94547,
+  "hi": 1.05199,
+  "definition": "corrected ratio, strata of exactly n = 16 runs, constant rate of 0.05 per min, b = 10-12.5 s, 400,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.corrected.frequent.n2": {
+  "value": 1.00318,
+  "lo": 0.94224,
+  "hi": 1.05308,
+  "definition": "corrected ratio, strata of exactly n = 2 runs, constant rate of 0.05 per min, b = 10-12.5 s, 400,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.corrected.frequent.n4": {
+  "value": 0.99942,
+  "lo": 0.93801,
+  "hi": 1.04955,
+  "definition": "corrected ratio, strata of exactly n = 4 runs, constant rate of 0.05 per min, b = 10-12.5 s, 400,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.corrected.frequent.n8": {
+  "value": 0.99911,
+  "lo": 0.94028,
+  "hi": 1.05408,
+  "definition": "corrected ratio, strata of exactly n = 8 runs, constant rate of 0.05 per min, b = 10-12.5 s, 400,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.corrected.rare.n16": {
+  "value": 0.99575,
+  "lo": 0.93883,
+  "hi": 1.0533,
+  "definition": "corrected ratio, strata of exactly n = 16 runs, constant rate of 0.005 per min, b = 10-12.5 s, 4,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.corrected.rare.n2": {
+  "value": 0.99601,
+  "lo": 0.94642,
+  "hi": 1.06882,
+  "definition": "corrected ratio, strata of exactly n = 2 runs, constant rate of 0.005 per min, b = 10-12.5 s, 4,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.corrected.rare.n4": {
+  "value": 0.99668,
+  "lo": 0.94741,
+  "hi": 1.06014,
+  "definition": "corrected ratio, strata of exactly n = 4 runs, constant rate of 0.005 per min, b = 10-12.5 s, 4,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.corrected.rare.n8": {
+  "value": 1.00103,
+  "lo": 0.95155,
+  "hi": 1.05642,
+  "definition": "corrected ratio, strata of exactly n = 8 runs, constant rate of 0.005 per min, b = 10-12.5 s, 4,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.corrected.rare_20s.n16": {
+  "value": 1.00157,
+  "lo": 0.95828,
+  "hi": 1.04108,
+  "definition": "corrected ratio, strata of exactly n = 16 runs, constant rate of 0.005 per min, b = 10-30 s, 1,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.corrected.rare_20s.n2": {
+  "value": 0.99935,
+  "lo": 0.95773,
+  "hi": 1.03914,
+  "definition": "corrected ratio, strata of exactly n = 2 runs, constant rate of 0.005 per min, b = 10-30 s, 1,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.corrected.rare_20s.n4": {
+  "value": 1.00074,
+  "lo": 0.96074,
+  "hi": 1.04047,
+  "definition": "corrected ratio, strata of exactly n = 4 runs, constant rate of 0.005 per min, b = 10-30 s, 1,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.corrected.rare_20s.n8": {
+  "value": 0.99762,
+  "lo": 0.96193,
+  "hi": 1.03778,
+  "definition": "corrected ratio, strata of exactly n = 8 runs, constant rate of 0.005 per min, b = 10-30 s, 1,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.formula.n16": {
+  "value": 0.96841,
+  "lo": null,
+  "hi": null,
+  "definition": "1/[n ln(n/(n-1))], ordinary ratio for rare stops and a short interval b when the true ratio is 1"
+ },
+ "sim_c.formula.n2": {
+  "value": 0.72135,
+  "lo": null,
+  "hi": null,
+  "definition": "1/[n ln(n/(n-1))], ordinary ratio for rare stops and a short interval b when the true ratio is 1"
+ },
+ "sim_c.formula.n4": {
+  "value": 0.86901,
+  "lo": null,
+  "hi": null,
+  "definition": "1/[n ln(n/(n-1))], ordinary ratio for rare stops and a short interval b when the true ratio is 1"
+ },
+ "sim_c.formula.n8": {
+  "value": 0.93611,
+  "lo": null,
+  "hi": null,
+  "definition": "1/[n ln(n/(n-1))], ordinary ratio for rare stops and a short interval b when the true ratio is 1"
+ },
+ "sim_c.n_minus_1_over_n.n16": {
+  "value": 0.9375,
+  "lo": null,
+  "hi": null,
+  "definition": "(n-1)/n"
+ },
+ "sim_c.n_minus_1_over_n.n2": {
+  "value": 0.5,
+  "lo": null,
+  "hi": null,
+  "definition": "(n-1)/n"
+ },
+ "sim_c.n_minus_1_over_n.n4": {
+  "value": 0.75,
+  "lo": null,
+  "hi": null,
+  "definition": "(n-1)/n"
+ },
+ "sim_c.n_minus_1_over_n.n8": {
+  "value": 0.875,
+  "lo": null,
+  "hi": null,
+  "definition": "(n-1)/n"
+ },
+ "sim_c.ordinary.frequent.n16": {
+  "value": 0.96277,
+  "lo": 0.90907,
+  "hi": 1.01307,
+  "definition": "ordinary ratio, strata of exactly n = 16 runs, constant rate of 0.05 per min, b = 10-12.5 s, 400,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.ordinary.frequent.n2": {
+  "value": 0.55648,
+  "lo": 0.52545,
+  "hi": 0.5838,
+  "definition": "ordinary ratio, strata of exactly n = 2 runs, constant rate of 0.05 per min, b = 10-12.5 s, 400,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.ordinary.frequent.n4": {
+  "value": 0.84698,
+  "lo": 0.79135,
+  "hi": 0.88829,
+  "definition": "ordinary ratio, strata of exactly n = 4 runs, constant rate of 0.05 per min, b = 10-12.5 s, 400,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.ordinary.frequent.n8": {
+  "value": 0.92447,
+  "lo": 0.87276,
+  "hi": 0.97481,
+  "definition": "ordinary ratio, strata of exactly n = 8 runs, constant rate of 0.05 per min, b = 10-12.5 s, 400,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.ordinary.rare.n16": {
+  "value": 0.96343,
+  "lo": 0.90822,
+  "hi": 1.01976,
+  "definition": "ordinary ratio, strata of exactly n = 16 runs, constant rate of 0.005 per min, b = 10-12.5 s, 4,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.ordinary.rare.n2": {
+  "value": 0.6982,
+  "lo": 0.66338,
+  "hi": 0.74612,
+  "definition": "ordinary ratio, strata of exactly n = 2 runs, constant rate of 0.005 per min, b = 10-12.5 s, 4,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.ordinary.rare.n4": {
+  "value": 0.86391,
+  "lo": 0.8203,
+  "hi": 0.92034,
+  "definition": "ordinary ratio, strata of exactly n = 4 runs, constant rate of 0.005 per min, b = 10-12.5 s, 4,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.ordinary.rare.n8": {
+  "value": 0.93622,
+  "lo": 0.88861,
+  "hi": 0.9874,
+  "definition": "ordinary ratio, strata of exactly n = 8 runs, constant rate of 0.005 per min, b = 10-12.5 s, 4,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.ordinary.rare_20s.n16": {
+  "value": 0.96946,
+  "lo": 0.92683,
+  "hi": 1.00754,
+  "definition": "ordinary ratio, strata of exactly n = 16 runs, constant rate of 0.005 per min, b = 10-30 s, 1,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.ordinary.rare_20s.n2": {
+  "value": 0.70613,
+  "lo": 0.6757,
+  "hi": 0.73364,
+  "definition": "ordinary ratio, strata of exactly n = 2 runs, constant rate of 0.005 per min, b = 10-30 s, 1,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.ordinary.rare_20s.n4": {
+  "value": 0.86697,
+  "lo": 0.83169,
+  "hi": 0.90178,
+  "definition": "ordinary ratio, strata of exactly n = 4 runs, constant rate of 0.005 per min, b = 10-30 s, 1,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.ordinary.rare_20s.n8": {
+  "value": 0.9327,
+  "lo": 0.89926,
+  "hi": 0.96893,
+  "definition": "ordinary ratio, strata of exactly n = 8 runs, constant rate of 0.005 per min, b = 10-30 s, 1,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.rare_limit.rare.n16": {
+  "value": 0.96841,
+  "lo": null,
+  "hi": null,
+  "definition": "ordinary ratio for rare stops with this length of b (integral), strata of exactly n = 16 runs, constant rate of 0.005 per min, b = 10-12.5 s, 4,000,000 runs per log, true ratio 1"
+ },
+ "sim_c.rare_limit.rare.n2": {
+  "value": 0.72092,
+  "lo": null,
+  "hi": null,
+  "definition": "ordinary ratio for rare stops with this length of b (integral), strata of exactly n = 2 runs, constant rate of 0.005 per min, b = 10-12.5 s, 4,000,000 runs per log, true ratio 1"
+ },
+ "sim_c.rare_limit.rare.n4": {
+  "value": 0.86894,
+  "lo": null,
+  "hi": null,
+  "definition": "ordinary ratio for rare stops with this length of b (integral), strata of exactly n = 4 runs, constant rate of 0.005 per min, b = 10-12.5 s, 4,000,000 runs per log, true ratio 1"
+ },
+ "sim_c.rare_limit.rare.n8": {
+  "value": 0.93609,
+  "lo": null,
+  "hi": null,
+  "definition": "ordinary ratio for rare stops with this length of b (integral), strata of exactly n = 8 runs, constant rate of 0.005 per min, b = 10-12.5 s, 4,000,000 runs per log, true ratio 1"
+ },
+ "sim_c.rare_limit.rare_20s.n16": {
+  "value": 0.96839,
+  "lo": null,
+  "hi": null,
+  "definition": "ordinary ratio for rare stops with this length of b (integral), strata of exactly n = 16 runs, constant rate of 0.005 per min, b = 10-30 s, 1,000,000 runs per log, true ratio 1"
+ },
+ "sim_c.rare_limit.rare_20s.n2": {
+  "value": 0.71829,
+  "lo": null,
+  "hi": null,
+  "definition": "ordinary ratio for rare stops with this length of b (integral), strata of exactly n = 2 runs, constant rate of 0.005 per min, b = 10-30 s, 1,000,000 runs per log, true ratio 1"
+ },
+ "sim_c.rare_limit.rare_20s.n4": {
+  "value": 0.86849,
+  "lo": null,
+  "hi": null,
+  "definition": "ordinary ratio for rare stops with this length of b (integral), strata of exactly n = 4 runs, constant rate of 0.005 per min, b = 10-30 s, 1,000,000 runs per log, true ratio 1"
+ },
+ "sim_c.rare_limit.rare_20s.n8": {
+  "value": 0.936,
+  "lo": null,
+  "hi": null,
+  "definition": "ordinary ratio for rare stops with this length of b (integral), strata of exactly n = 8 runs, constant rate of 0.005 per min, b = 10-30 s, 1,000,000 runs per log, true ratio 1"
+ },
+ "sim_c.selfpairs.frequent.n16": {
+  "value": 0.93616,
+  "lo": 0.88586,
+  "hi": 0.98567,
+  "definition": "Equation (2) with the pairs i = j left in, strata of exactly n = 16 runs, constant rate of 0.05 per min, b = 10-12.5 s, 400,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.selfpairs.frequent.n2": {
+  "value": 0.49915,
+  "lo": 0.46887,
+  "hi": 0.52404,
+  "definition": "Equation (2) with the pairs i = j left in, strata of exactly n = 2 runs, constant rate of 0.05 per min, b = 10-12.5 s, 400,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.selfpairs.frequent.n4": {
+  "value": 0.74781,
+  "lo": 0.70184,
+  "hi": 0.78531,
+  "definition": "Equation (2) with the pairs i = j left in, strata of exactly n = 4 runs, constant rate of 0.05 per min, b = 10-12.5 s, 400,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.selfpairs.frequent.n8": {
+  "value": 0.87317,
+  "lo": 0.82175,
+  "hi": 0.92122,
+  "definition": "Equation (2) with the pairs i = j left in, strata of exactly n = 8 runs, constant rate of 0.05 per min, b = 10-12.5 s, 400,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.selfpairs.rare.n16": {
+  "value": 0.93346,
+  "lo": 0.88011,
+  "hi": 0.98741,
+  "definition": "Equation (2) with the pairs i = j left in, strata of exactly n = 16 runs, constant rate of 0.005 per min, b = 10-12.5 s, 4,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.selfpairs.rare.n2": {
+  "value": 0.49776,
+  "lo": 0.473,
+  "hi": 0.53413,
+  "definition": "Equation (2) with the pairs i = j left in, strata of exactly n = 2 runs, constant rate of 0.005 per min, b = 10-12.5 s, 4,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.selfpairs.rare.n4": {
+  "value": 0.74733,
+  "lo": 0.71038,
+  "hi": 0.79491,
+  "definition": "Equation (2) with the pairs i = j left in, strata of exactly n = 4 runs, constant rate of 0.005 per min, b = 10-12.5 s, 4,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.selfpairs.rare.n8": {
+  "value": 0.87579,
+  "lo": 0.83251,
+  "hi": 0.92427,
+  "definition": "Equation (2) with the pairs i = j left in, strata of exactly n = 8 runs, constant rate of 0.005 per min, b = 10-12.5 s, 4,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.selfpairs.rare_20s.n16": {
+  "value": 0.93888,
+  "lo": 0.8983,
+  "hi": 0.9759,
+  "definition": "Equation (2) with the pairs i = j left in, strata of exactly n = 16 runs, constant rate of 0.005 per min, b = 10-30 s, 1,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.selfpairs.rare_20s.n2": {
+  "value": 0.49927,
+  "lo": 0.47846,
+  "hi": 0.5192,
+  "definition": "Equation (2) with the pairs i = j left in, strata of exactly n = 2 runs, constant rate of 0.005 per min, b = 10-30 s, 1,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.selfpairs.rare_20s.n4": {
+  "value": 0.75023,
+  "lo": 0.72026,
+  "hi": 0.78,
+  "definition": "Equation (2) with the pairs i = j left in, strata of exactly n = 4 runs, constant rate of 0.005 per min, b = 10-30 s, 1,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "sim_c.selfpairs.rare_20s.n8": {
+  "value": 0.87274,
+  "lo": 0.84152,
+  "hi": 0.90787,
+  "definition": "Equation (2) with the pairs i = j left in, strata of exactly n = 8 runs, constant rate of 0.005 per min, b = 10-30 s, 1,000,000 runs per log, true ratio 1; median of 200 simulated logs; lo and hi: 5th and 95th percentiles"
+ },
+ "slow.gain_pct.every.s_1": {
+  "value": 0,
+  "lo": 0,
+  "hi": 0,
+  "definition": "against every stop (% more), performance loss as run time, every stop"
+ },
+ "slow.gain_pct.every.s_2": {
+  "value": 0,
+  "lo": 0,
+  "hi": 0,
+  "definition": "against every stop (% more), performance loss as run time, every stop"
+ },
+ "slow.gain_pct.every.s_3": {
+  "value": 0,
+  "lo": 0,
+  "hi": 0,
+  "definition": "against every stop (% more), performance loss as run time, every stop"
+ },
+ "slow.gain_pct.every.s_4": {
+  "value": 0,
+  "lo": 0,
+  "hi": 0,
+  "definition": "against every stop (% more), performance loss as run time, every stop"
+ },
+ "slow.gain_pct.every.s_5": {
+  "value": 0,
+  "lo": 0,
+  "hi": 0,
+  "definition": "against every stop (% more), performance loss as run time, every stop"
+ },
+ "slow.gain_pct.joined.s_1": {
+  "value": 27.5529,
+  "lo": 26.41157,
+  "hi": 28.66207,
+  "definition": "against every stop (% more), performance loss as run time, stops joined within the window of the paper, run time with performance loss"
+ },
+ "slow.gain_pct.joined.s_2": {
+  "value": 41.24969,
+  "lo": 39.20217,
+  "hi": 43.3362,
+  "definition": "against every stop (% more), performance loss as run time, stops joined within the window of the paper, run time with performance loss"
+ },
+ "slow.gain_pct.joined.s_3": {
+  "value": 9.00838,
+  "lo": 7.96635,
+  "hi": 10.17303,
+  "definition": "against every stop (% more), performance loss as run time, stops joined within the window of the paper, run time with performance loss"
+ },
+ "slow.gain_pct.joined.s_4": {
+  "value": 27.3019,
+  "lo": 24.39041,
+  "hi": 30.27278,
+  "definition": "against every stop (% more), performance loss as run time, stops joined within the window of the paper, run time with performance loss"
+ },
+ "slow.gain_pct.joined.s_5": {
+  "value": 12.11677,
+  "lo": 11.25503,
+  "hi": 12.97269,
+  "definition": "against every stop (% more), performance loss as run time, stops joined within the window of the paper, run time with performance loss"
+ },
+ "slow.gain_pct.joined_as_in_paper.s_1": {
+  "value": 26.45006,
+  "lo": 25.33645,
+  "hi": 27.51008,
+  "definition": "against every stop (% more), performance loss as run time, joined exactly as in the paper (runs of production only)"
+ },
+ "slow.gain_pct.joined_as_in_paper.s_2": {
+  "value": 36.26089,
+  "lo": 34.32891,
+  "hi": 38.25675,
+  "definition": "against every stop (% more), performance loss as run time, joined exactly as in the paper (runs of production only)"
+ },
+ "slow.gain_pct.joined_as_in_paper.s_3": {
+  "value": 8.4329,
+  "lo": 7.48065,
+  "hi": 9.46723,
+  "definition": "against every stop (% more), performance loss as run time, joined exactly as in the paper (runs of production only)"
+ },
+ "slow.gain_pct.joined_as_in_paper.s_4": {
+  "value": 22.16346,
+  "lo": 19.86912,
+  "hi": 24.52778,
+  "definition": "against every stop (% more), performance loss as run time, joined exactly as in the paper (runs of production only)"
+ },
+ "slow.gain_pct.joined_as_in_paper.s_5": {
+  "value": 10.74779,
+  "lo": 9.91303,
+  "hi": 11.58367,
+  "definition": "against every stop (% more), performance loss as run time, joined exactly as in the paper (runs of production only)"
+ },
+ "slow.gain_pct.joined_own_window.s_1": {
+  "value": 27.5529,
+  "lo": 26.41157,
+  "hi": 28.66207,
+  "definition": "against every stop (% more), performance loss as run time, the same with the window estimated from such runs"
+ },
+ "slow.gain_pct.joined_own_window.s_2": {
+  "value": 37.98283,
+  "lo": 35.97789,
+  "hi": 40.0276,
+  "definition": "against every stop (% more), performance loss as run time, the same with the window estimated from such runs"
+ },
+ "slow.gain_pct.joined_own_window.s_3": {
+  "value": 8.58375,
+  "lo": 7.58225,
+  "hi": 9.65073,
+  "definition": "against every stop (% more), performance loss as run time, the same with the window estimated from such runs"
+ },
+ "slow.gain_pct.joined_own_window.s_4": {
+  "value": 30.08768,
+  "lo": 26.86458,
+  "hi": 33.31585,
+  "definition": "against every stop (% more), performance loss as run time, the same with the window estimated from such runs"
+ },
+ "slow.gain_pct.joined_own_window.s_5": {
+  "value": 13.23975,
+  "lo": 12.32206,
+  "hi": 14.17155,
+  "definition": "against every stop (% more), performance loss as run time, the same with the window estimated from such runs"
+ },
+ "slow.gain_pct.three_min.s_1": {
+  "value": 428.71337,
+  "lo": 411.62944,
+  "hi": 446.27601,
+  "definition": "against every stop (% more), performance loss as run time, stops of at least 3 min, shorter stops as run time"
+ },
+ "slow.gain_pct.three_min.s_2": {
+  "value": 711.55716,
+  "lo": 670.77604,
+  "hi": 755.47476,
+  "definition": "against every stop (% more), performance loss as run time, stops of at least 3 min, shorter stops as run time"
+ },
+ "slow.gain_pct.three_min.s_3": {
+  "value": 329.43821,
+  "lo": 305.86816,
+  "hi": 355.55466,
+  "definition": "against every stop (% more), performance loss as run time, stops of at least 3 min, shorter stops as run time"
+ },
+ "slow.gain_pct.three_min.s_4": {
+  "value": 1750.80668,
+  "lo": 1617.82027,
+  "hi": 1906.32225,
+  "definition": "against every stop (% more), performance loss as run time, stops of at least 3 min, shorter stops as run time"
+ },
+ "slow.gain_pct.three_min.s_5": {
+  "value": 904.20476,
+  "lo": 825.4284,
+  "hi": 996.54449,
+  "definition": "against every stop (% more), performance loss as run time, stops of at least 3 min, shorter stops as run time"
+ },
+ "slow.longer_pct.s_1": {
+  "value": 19.99711,
+  "lo": 19.21631,
+  "hi": 20.80833,
+  "definition": "MTBF of every stop with performance loss as run time against production only (% more)"
+ },
+ "slow.longer_pct.s_2": {
+  "value": 26.78881,
+  "lo": 25.2428,
+  "hi": 28.50789,
+  "definition": "MTBF of every stop with performance loss as run time against production only (% more)"
+ },
+ "slow.longer_pct.s_3": {
+  "value": 10.10493,
+  "lo": 9.46756,
+  "hi": 10.78539,
+  "definition": "MTBF of every stop with performance loss as run time against production only (% more)"
+ },
+ "slow.longer_pct.s_4": {
+  "value": 57.08051,
+  "lo": 54.40013,
+  "hi": 59.78659,
+  "definition": "MTBF of every stop with performance loss as run time against production only (% more)"
+ },
+ "slow.longer_pct.s_5": {
+  "value": 22.63445,
+  "lo": 21.27122,
+  "hi": 24.11991,
+  "definition": "MTBF of every stop with performance loss as run time against production only (% more)"
+ },
+ "slow.mtbf_min.every.s_1": {
+  "value": 17.00903,
+  "lo": 16.46311,
+  "hi": 17.56092,
+  "definition": "MTBF (min), performance loss as run time, every stop"
+ },
+ "slow.mtbf_min.every.s_2": {
+  "value": 5.94353,
+  "lo": 5.71872,
+  "hi": 6.17796,
+  "definition": "MTBF (min), performance loss as run time, every stop"
+ },
+ "slow.mtbf_min.every.s_3": {
+  "value": 25.57309,
+  "lo": 24.0382,
+  "hi": 27.18132,
+  "definition": "MTBF (min), performance loss as run time, every stop"
+ },
+ "slow.mtbf_min.every.s_4": {
+  "value": 13.93388,
+  "lo": 13.06925,
+  "hi": 14.91284,
+  "definition": "MTBF (min), performance loss as run time, every stop"
+ },
+ "slow.mtbf_min.every.s_5": {
+  "value": 21.12668,
+  "lo": 20.06196,
+  "hi": 22.2816,
+  "definition": "MTBF (min), performance loss as run time, every stop"
+ },
+ "slow.mtbf_min.joined.s_1": {
+  "value": 21.69552,
+  "lo": 21.03951,
+  "hi": 22.34739,
+  "definition": "MTBF (min), performance loss as run time, stops joined within the window of the paper, run time with performance loss"
+ },
+ "slow.mtbf_min.joined.s_2": {
+  "value": 8.39522,
+  "lo": 8.09573,
+  "hi": 8.70412,
+  "definition": "MTBF (min), performance loss as run time, stops joined within the window of the paper, run time with performance loss"
+ },
+ "slow.mtbf_min.joined.s_3": {
+  "value": 27.87681,
+  "lo": 26.22748,
+  "hi": 29.59775,
+  "definition": "MTBF (min), performance loss as run time, stops joined within the window of the paper, run time with performance loss"
+ },
+ "slow.mtbf_min.joined.s_4": {
+  "value": 17.73809,
+  "lo": 16.81007,
+  "hi": 18.79088,
+  "definition": "MTBF (min), performance loss as run time, stops joined within the window of the paper, run time with performance loss"
+ },
+ "slow.mtbf_min.joined.s_5": {
+  "value": 23.68655,
+  "lo": 22.5091,
+  "hi": 24.93584,
+  "definition": "MTBF (min), performance loss as run time, stops joined within the window of the paper, run time with performance loss"
+ },
+ "slow.mtbf_min.joined_as_in_paper.s_1": {
+  "value": 21.50793,
+  "lo": 20.85661,
+  "hi": 22.15486,
+  "definition": "MTBF (min), performance loss as run time, joined exactly as in the paper (runs of production only)"
+ },
+ "slow.mtbf_min.joined_as_in_paper.s_2": {
+  "value": 8.09871,
+  "lo": 7.79198,
+  "hi": 8.41093,
+  "definition": "MTBF (min), performance loss as run time, joined exactly as in the paper (runs of production only)"
+ },
+ "slow.mtbf_min.joined_as_in_paper.s_3": {
+  "value": 27.72964,
+  "lo": 26.07187,
+  "hi": 29.4411,
+  "definition": "MTBF (min), performance loss as run time, joined exactly as in the paper (runs of production only)"
+ },
+ "slow.mtbf_min.joined_as_in_paper.s_4": {
+  "value": 17.02211,
+  "lo": 16.11184,
+  "hi": 18.04726,
+  "definition": "MTBF (min), performance loss as run time, joined exactly as in the paper (runs of production only)"
+ },
+ "slow.mtbf_min.joined_as_in_paper.s_5": {
+  "value": 23.39733,
+  "lo": 22.23803,
+  "hi": 24.65108,
+  "definition": "MTBF (min), performance loss as run time, joined exactly as in the paper (runs of production only)"
+ },
+ "slow.mtbf_min.joined_own_window.s_1": {
+  "value": 21.69552,
+  "lo": 21.03951,
+  "hi": 22.34739,
+  "definition": "MTBF (min), performance loss as run time, the same with the window estimated from such runs"
+ },
+ "slow.mtbf_min.joined_own_window.s_2": {
+  "value": 8.20106,
+  "lo": 7.90749,
+  "hi": 8.50501,
+  "definition": "MTBF (min), performance loss as run time, the same with the window estimated from such runs"
+ },
+ "slow.mtbf_min.joined_own_window.s_3": {
+  "value": 27.76822,
+  "lo": 26.12003,
+  "hi": 29.48662,
+  "definition": "MTBF (min), performance loss as run time, the same with the window estimated from such runs"
+ },
+ "slow.mtbf_min.joined_own_window.s_4": {
+  "value": 18.12626,
+  "lo": 17.18466,
+  "hi": 19.20311,
+  "definition": "MTBF (min), performance loss as run time, the same with the window estimated from such runs"
+ },
+ "slow.mtbf_min.joined_own_window.s_5": {
+  "value": 23.9238,
+  "lo": 22.72804,
+  "hi": 25.19004,
+  "definition": "MTBF (min), performance loss as run time, the same with the window estimated from such runs"
+ },
+ "slow.mtbf_min.three_min.s_1": {
+  "value": 89.92904,
+  "lo": 86.35644,
+  "hi": 93.5231,
+  "definition": "MTBF (min), performance loss as run time, stops of at least 3 min, shorter stops as run time"
+ },
+ "slow.mtbf_min.three_min.s_2": {
+  "value": 48.23517,
+  "lo": 46.14479,
+  "hi": 50.48716,
+  "definition": "MTBF (min), performance loss as run time, stops of at least 3 min, shorter stops as run time"
+ },
+ "slow.mtbf_min.three_min.s_3": {
+  "value": 109.82061,
+  "lo": 104.20327,
+  "hi": 115.94703,
+  "definition": "MTBF (min), performance loss as run time, stops of at least 3 min, shorter stops as run time"
+ },
+ "slow.mtbf_min.three_min.s_4": {
+  "value": 257.8891,
+  "lo": 240.15684,
+  "hi": 277.81542,
+  "definition": "MTBF (min), performance loss as run time, stops of at least 3 min, shorter stops as run time"
+ },
+ "slow.mtbf_min.three_min.s_5": {
+  "value": 212.15513,
+  "lo": 195.48513,
+  "hi": 231.02179,
+  "definition": "MTBF (min), performance loss as run time, stops of at least 3 min, shorter stops as run time"
+ },
+ "slow.share_of_stops_with_production.s_1": {
+  "value": 0.8336,
+  "lo": null,
+  "hi": null,
+  "definition": "share of stops followed directly by a run of production (the runs of the paper)"
+ },
+ "slow.share_of_stops_with_production.s_2": {
+  "value": 0.72553,
+  "lo": null,
+  "hi": null,
+  "definition": "share of stops followed directly by a run of production (the runs of the paper)"
+ },
+ "slow.share_of_stops_with_production.s_3": {
+  "value": 0.51685,
+  "lo": null,
+  "hi": null,
+  "definition": "share of stops followed directly by a run of production (the runs of the paper)"
+ },
+ "slow.share_of_stops_with_production.s_4": {
+  "value": 0.684,
+  "lo": null,
+  "hi": null,
+  "definition": "share of stops followed directly by a run of production (the runs of the paper)"
+ },
+ "slow.share_of_stops_with_production.s_5": {
+  "value": 0.78828,
+  "lo": null,
+  "hi": null,
+  "definition": "share of stops followed directly by a run of production (the runs of the paper)"
+ },
+ "slow.share_of_stops_with_restart.s_1": {
+  "value": 0.96833,
+  "lo": null,
+  "hi": null,
+  "definition": "share of stops followed directly by such a run"
+ },
+ "slow.share_of_stops_with_restart.s_2": {
+  "value": 0.9394,
+  "lo": null,
+  "hi": null,
+  "definition": "share of stops followed directly by such a run"
+ },
+ "slow.share_of_stops_with_restart.s_3": {
+  "value": 0.84395,
+  "lo": null,
+  "hi": null,
+  "definition": "share of stops followed directly by such a run"
+ },
+ "slow.share_of_stops_with_restart.s_4": {
+  "value": 0.96038,
+  "lo": null,
+  "hi": null,
+  "definition": "share of stops followed directly by such a run"
+ },
+ "slow.share_of_stops_with_restart.s_5": {
+  "value": 0.9696,
+  "lo": null,
+  "hi": null,
+  "definition": "share of stops followed directly by such a run"
+ },
+ "slow.window.s_1": {
+  "value": 22.5,
+  "lo": 22.5,
+  "hi": 22.5,
+  "definition": "window (s) if production and performance loss in unbroken sequence form one run"
+ },
+ "slow.window.s_2": {
+  "value": 40,
+  "lo": 35,
+  "hi": 52.5,
+  "definition": "window (s) if production and performance loss in unbroken sequence form one run"
+ },
+ "slow.window.s_3": {
+  "value": 20,
+  "lo": 20,
+  "hi": 25,
+  "definition": "window (s) if production and performance loss in unbroken sequence form one run"
+ },
+ "slow.window.s_4": {
+  "value": 47.5,
+  "lo": 40,
+  "hi": 52.5,
+  "definition": "window (s) if production and performance loss in unbroken sequence form one run"
+ },
+ "slow.window.s_5": {
+  "value": 32.5,
+  "lo": 27.5,
+  "hi": 35,
+  "definition": "window (s) if production and performance loss in unbroken sequence form one run"
+ },
+ "strata.1h.peak_bin.s_1": {
+  "value": 7.5,
+  "lo": null,
+  "hi": null,
+  "definition": "left edge of the bin with the highest same-alarm ratio (s), strata of 1 h"
+ },
+ "strata.1h.peak_bin.s_2": {
+  "value": 7.5,
+  "lo": null,
+  "hi": null,
+  "definition": "left edge of the bin with the highest same-alarm ratio (s), strata of 1 h"
+ },
+ "strata.1h.peak_bin.s_3": {
+  "value": 7.5,
+  "lo": null,
+  "hi": null,
+  "definition": "left edge of the bin with the highest same-alarm ratio (s), strata of 1 h"
+ },
+ "strata.1h.peak_bin.s_4": {
+  "value": 5,
+  "lo": null,
+  "hi": null,
+  "definition": "left edge of the bin with the highest same-alarm ratio (s), strata of 1 h"
+ },
+ "strata.1h.peak_bin.s_5": {
+  "value": 7.5,
+  "lo": null,
+  "hi": null,
+  "definition": "left edge of the bin with the highest same-alarm ratio (s), strata of 1 h"
+ },
+ "strata.1h.ratio_other.s_1": {
+  "value": 0.89525,
+  "lo": 0.7069,
+  "hi": 1.12328,
+  "definition": "corrected ratio at 10-30 s, other alarm, strata of 1 h"
+ },
+ "strata.1h.ratio_other.s_2": {
+  "value": 1.24035,
+  "lo": 0.96718,
+  "hi": 1.5462,
+  "definition": "corrected ratio at 10-30 s, other alarm, strata of 1 h"
+ },
+ "strata.1h.ratio_other.s_3": {
+  "value": 0.812,
+  "lo": 0.37228,
+  "hi": 1.34673,
+  "definition": "corrected ratio at 10-30 s, other alarm, strata of 1 h"
+ },
+ "strata.1h.ratio_other.s_4": {
+  "value": 2.79428,
+  "lo": 2.2601,
+  "hi": 3.45107,
+  "definition": "corrected ratio at 10-30 s, other alarm, strata of 1 h"
+ },
+ "strata.1h.ratio_other.s_5": {
+  "value": 1.67697,
+  "lo": 1.27832,
+  "hi": 2.14156,
+  "definition": "corrected ratio at 10-30 s, other alarm, strata of 1 h"
+ },
+ "strata.1h.ratio_same.s_1": {
+  "value": 5.09695,
+  "lo": 4.61974,
+  "hi": 5.62347,
+  "definition": "corrected ratio at 10-30 s, same alarm, strata of 1 h (clock blocks, UTC)"
+ },
+ "strata.1h.ratio_same.s_2": {
+  "value": 6.03775,
+  "lo": 5.23289,
+  "hi": 6.97096,
+  "definition": "corrected ratio at 10-30 s, same alarm, strata of 1 h (clock blocks, UTC)"
+ },
+ "strata.1h.ratio_same.s_3": {
+  "value": 3.14723,
+  "lo": 2.3928,
+  "hi": 4.27337,
+  "definition": "corrected ratio at 10-30 s, same alarm, strata of 1 h (clock blocks, UTC)"
+ },
+ "strata.1h.ratio_same.s_4": {
+  "value": 3.21861,
+  "lo": 2.73552,
+  "hi": 3.77946,
+  "definition": "corrected ratio at 10-30 s, same alarm, strata of 1 h (clock blocks, UTC)"
+ },
+ "strata.1h.ratio_same.s_5": {
+  "value": 3.04896,
+  "lo": 2.60271,
+  "hi": 3.56414,
+  "definition": "corrected ratio at 10-30 s, same alarm, strata of 1 h (clock blocks, UTC)"
+ },
+ "strata.1h.runs_per_stratum.s_1": {
+  "value": 2.45392,
+  "lo": null,
+  "hi": null,
+  "definition": "mean number of runs per stratum, strata of 1 h"
+ },
+ "strata.1h.runs_per_stratum.s_2": {
+  "value": 2.45536,
+  "lo": null,
+  "hi": null,
+  "definition": "mean number of runs per stratum, strata of 1 h"
+ },
+ "strata.1h.runs_per_stratum.s_3": {
+  "value": 1.71368,
+  "lo": null,
+  "hi": null,
+  "definition": "mean number of runs per stratum, strata of 1 h"
+ },
+ "strata.1h.runs_per_stratum.s_4": {
+  "value": 2.2367,
+  "lo": null,
+  "hi": null,
+  "definition": "mean number of runs per stratum, strata of 1 h"
+ },
+ "strata.1h.runs_per_stratum.s_5": {
+  "value": 2.06107,
+  "lo": null,
+  "hi": null,
+  "definition": "mean number of runs per stratum, strata of 1 h"
+ },
+ "strata.1h.window.s_1": {
+  "value": 22.5,
+  "lo": 22.5,
+  "hi": 22.5,
+  "definition": "window (s), strata of 1 h"
+ },
+ "strata.1h.window.s_2": {
+  "value": 55,
+  "lo": 35,
+  "hi": 57.5,
+  "definition": "window (s), strata of 1 h"
+ },
+ "strata.1h.window.s_3": {
+  "value": 22.5,
+  "lo": 20,
+  "hi": 25,
+  "definition": "window (s), strata of 1 h"
+ },
+ "strata.1h.window.s_4": {
+  "value": 30,
+  "lo": 22.5,
+  "hi": 37.5,
+  "definition": "window (s), strata of 1 h"
+ },
+ "strata.1h.window.s_5": {
+  "value": 25,
+  "lo": 22.5,
+  "hi": 30,
+  "definition": "window (s), strata of 1 h"
+ },
+ "strata.30min.peak_bin.s_1": {
+  "value": 7.5,
+  "lo": null,
+  "hi": null,
+  "definition": "left edge of the bin with the highest same-alarm ratio (s), strata of 30 min"
+ },
+ "strata.30min.peak_bin.s_2": {
+  "value": 7.5,
+  "lo": null,
+  "hi": null,
+  "definition": "left edge of the bin with the highest same-alarm ratio (s), strata of 30 min"
+ },
+ "strata.30min.peak_bin.s_3": {
+  "value": 7.5,
+  "lo": null,
+  "hi": null,
+  "definition": "left edge of the bin with the highest same-alarm ratio (s), strata of 30 min"
+ },
+ "strata.30min.peak_bin.s_4": {
+  "value": 5,
+  "lo": null,
+  "hi": null,
+  "definition": "left edge of the bin with the highest same-alarm ratio (s), strata of 30 min"
+ },
+ "strata.30min.peak_bin.s_5": {
+  "value": 7.5,
+  "lo": null,
+  "hi": null,
+  "definition": "left edge of the bin with the highest same-alarm ratio (s), strata of 30 min"
+ },
+ "strata.30min.ratio_other.s_1": {
+  "value": 0.83578,
+  "lo": 0.60782,
+  "hi": 1.09203,
+  "definition": "corrected ratio at 10-30 s, other alarm, strata of 30 min"
+ },
+ "strata.30min.ratio_other.s_2": {
+  "value": 1.11868,
+  "lo": 0.8047,
+  "hi": 1.4483,
+  "definition": "corrected ratio at 10-30 s, other alarm, strata of 30 min"
+ },
+ "strata.30min.ratio_other.s_3": {
+  "value": 0.91315,
+  "lo": 0.42484,
+  "hi": 1.51717,
+  "definition": "corrected ratio at 10-30 s, other alarm, strata of 30 min"
+ },
+ "strata.30min.ratio_other.s_4": {
+  "value": 2.79963,
+  "lo": 2.14452,
+  "hi": 3.56314,
+  "definition": "corrected ratio at 10-30 s, other alarm, strata of 30 min"
+ },
+ "strata.30min.ratio_other.s_5": {
+  "value": 1.72855,
+  "lo": 1.20553,
+  "hi": 2.35097,
+  "definition": "corrected ratio at 10-30 s, other alarm, strata of 30 min"
+ },
+ "strata.30min.ratio_same.s_1": {
+  "value": 5.64919,
+  "lo": 5.11282,
+  "hi": 6.20221,
+  "definition": "corrected ratio at 10-30 s, same alarm, strata of 30 min (clock blocks, UTC)"
+ },
+ "strata.30min.ratio_same.s_2": {
+  "value": 6.2953,
+  "lo": 5.38599,
+  "hi": 7.37097,
+  "definition": "corrected ratio at 10-30 s, same alarm, strata of 30 min (clock blocks, UTC)"
+ },
+ "strata.30min.ratio_same.s_3": {
+  "value": 3.33927,
+  "lo": 2.49024,
+  "hi": 4.57361,
+  "definition": "corrected ratio at 10-30 s, same alarm, strata of 30 min (clock blocks, UTC)"
+ },
+ "strata.30min.ratio_same.s_4": {
+  "value": 3.12922,
+  "lo": 2.63112,
+  "hi": 3.65239,
+  "definition": "corrected ratio at 10-30 s, same alarm, strata of 30 min (clock blocks, UTC)"
+ },
+ "strata.30min.ratio_same.s_5": {
+  "value": 3.16941,
+  "lo": 2.6978,
+  "hi": 3.70818,
+  "definition": "corrected ratio at 10-30 s, same alarm, strata of 30 min (clock blocks, UTC)"
+ },
+ "strata.30min.runs_per_stratum.s_1": {
+  "value": 1.9817,
+  "lo": null,
+  "hi": null,
+  "definition": "mean number of runs per stratum, strata of 30 min"
+ },
+ "strata.30min.runs_per_stratum.s_2": {
+  "value": 2.08924,
+  "lo": null,
+  "hi": null,
+  "definition": "mean number of runs per stratum, strata of 30 min"
+ },
+ "strata.30min.runs_per_stratum.s_3": {
+  "value": 1.52861,
+  "lo": null,
+  "hi": null,
+  "definition": "mean number of runs per stratum, strata of 30 min"
+ },
+ "strata.30min.runs_per_stratum.s_4": {
+  "value": 1.9093,
+  "lo": null,
+  "hi": null,
+  "definition": "mean number of runs per stratum, strata of 30 min"
+ },
+ "strata.30min.runs_per_stratum.s_5": {
+  "value": 1.67394,
+  "lo": null,
+  "hi": null,
+  "definition": "mean number of runs per stratum, strata of 30 min"
+ },
+ "strata.30min.window.s_1": {
+  "value": 22.5,
+  "lo": 22.5,
+  "hi": 22.5,
+  "definition": "window (s), strata of 30 min"
+ },
+ "strata.30min.window.s_2": {
+  "value": 55,
+  "lo": 35,
+  "hi": 57.5,
+  "definition": "window (s), strata of 30 min"
+ },
+ "strata.30min.window.s_3": {
+  "value": 22.5,
+  "lo": 20,
+  "hi": 25,
+  "definition": "window (s), strata of 30 min"
+ },
+ "strata.30min.window.s_4": {
+  "value": 30,
+  "lo": 22.5,
+  "hi": 40,
+  "definition": "window (s), strata of 30 min"
+ },
+ "strata.30min.window.s_5": {
+  "value": 27.5,
+  "lo": 22.5,
+  "hi": 32.5,
+  "definition": "window (s), strata of 30 min"
+ }
+}

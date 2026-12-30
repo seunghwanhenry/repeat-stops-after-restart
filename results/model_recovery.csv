@@ -1,0 +1,125 @@
+truth,fitted,quantity,true_value,median,p5,p95
+"two components, per-run background","one, per-run background",p1,0.3063,0.3086,0.3014,0.3146
+"two components, per-run background","one, per-run background",med1,7.18,7.3298,7.2443,7.4029
+"two components, per-run background","one, per-run background",s1,0.2915,0.2994,0.2916,0.3052
+"two components, per-run background","one, per-run background",a,1.9445,0.4091,0.3574,0.4454
+"two components, per-run background","one, per-run background",b,2300.6132,168.6911,134.9039,201.8768
+"two components, per-run background","one, per-run background",window,55.5,14.5,14.5,15.0
+"two components, per-run background","one, per-run background",returns,4382.5,3575.6175,3512.2179,3658.3695
+"two components, per-run background","two, per-run background",p1,0.3063,0.3056,0.2944,0.3158
+"two components, per-run background","two, per-run background",p2,0.0838,0.0835,0.0713,0.0955
+"two components, per-run background","two, per-run background",med1,7.18,7.1903,7.0934,7.2438
+"two components, per-run background","two, per-run background",med2,28.203,27.8874,25.3597,29.5044
+"two components, per-run background","two, per-run background",s1,0.2915,0.2912,0.2833,0.2977
+"two components, per-run background","two, per-run background",s2,0.5754,0.5705,0.4898,0.6752
+"two components, per-run background","two, per-run background",a,1.9445,1.8498,1.3847,3.4423
+"two components, per-run background","two, per-run background",b,2300.6132,2106.8339,1459.5366,4479.9005
+"two components, per-run background","two, per-run background",window,55.5,55.0,50.0,60.775
+"two components, per-run background","two, per-run background",returns,4382.5,4367.1915,4284.2623,4482.5563
+"two components, per-run background",rate-based,window,55.5,55.0,45.0,62.5
+"two components, per-run background","two against one, per-run background",dAIC,,470.3946,396.5605,531.507
+"two components, per-run background","two against one, per-run background",share of replicates with dAIC > 0,,1.0,,
+"two components, per-run background","two against one, per-run background",share of replicates with dAIC > 10,,1.0,,
+"one component, per-run background","one, per-run background",p1,0.3104,0.3102,0.3031,0.3172
+"one component, per-run background","one, per-run background",med1,7.3425,7.3574,7.2716,7.406
+"one component, per-run background","one, per-run background",s1,0.3046,0.3045,0.2986,0.3136
+"one component, per-run background","one, per-run background",a,0.4477,0.4463,0.4095,0.4823
+"one component, per-run background","one, per-run background",b,200.8713,198.0445,176.2543,228.6239
+"one component, per-run background","one, per-run background",window,15.0,15.0,15.0,15.5
+"one component, per-run background","one, per-run background",returns,3582.5,3587.9924,3500.3465,3676.8831
+"one component, per-run background","two, per-run background",p1,0.3104,0.3068,0.2857,0.316
+"one component, per-run background","two, per-run background",p2,,0.0062,0.0023,0.0347
+"one component, per-run background","two, per-run background",med1,7.3425,7.3314,7.1208,7.3981
+"one component, per-run background","two, per-run background",med2,,14.2221,10.6813,120.0
+"one component, per-run background","two, per-run background",s1,0.3046,0.3014,0.2892,0.3123
+"one component, per-run background","two, per-run background",s2,,0.1715,0.1,1.0
+"one component, per-run background","two, per-run background",a,0.4477,0.454,0.4137,0.506
+"one component, per-run background","two, per-run background",b,200.8713,209.7608,182.0583,255.7723
+"one component, per-run background","two, per-run background",window,15.0,15.5,15.0,15.775
+"one component, per-run background","two, per-run background",returns,3582.5,3609.3391,3522.7662,3772.6164
+"one component, per-run background",rate-based,window,15.0,20.0,17.5,20.0
+"one component, per-run background","two against one, per-run background",dAIC,,-2.6916,-5.5437,1.2106
+"one component, per-run background","two against one, per-run background",share of replicates with dAIC > 0,,0.22,,
+"one component, per-run background","two against one, per-run background",share of replicates with dAIC > 10,,0.0,,
+"two components, stratum background","one, per-run background",p1,0.3063,0.306,0.2986,0.3117
+"two components, stratum background","one, per-run background",med1,7.1931,7.3212,7.244,7.4109
+"two components, stratum background","one, per-run background",s1,0.2916,0.2986,0.289,0.3068
+"two components, stratum background","one, per-run background",a,0.8983,0.2675,0.2389,0.3048
+"two components, stratum background","one, per-run background",b,1277.5227,120.8257,97.6488,153.5398
+"two components, stratum background","one, per-run background",window,53.0,15.0,14.5,15.5
+"two components, stratum background","one, per-run background",returns,4251.0,3559.8781,3473.7559,3632.6172
+"two components, stratum background","two, per-run background",p1,0.3063,0.3057,0.2985,0.3124
+"two components, stratum background","two, per-run background",p2,0.0685,0.0712,0.0607,0.0778
+"two components, stratum background","two, per-run background",med1,7.1931,7.2015,7.1084,7.2831
+"two components, stratum background","two, per-run background",med2,27.1203,27.3993,25.6629,29.5269
+"two components, stratum background","two, per-run background",s1,0.2916,0.2926,0.2853,0.3
+"two components, stratum background","two, per-run background",s2,0.5257,0.5285,0.4702,0.6119
+"two components, stratum background","two, per-run background",a,0.8983,0.9674,0.751,1.2046
+"two components, stratum background","two, per-run background",b,1277.5227,1376.481,1001.7804,1859.7627
+"two components, stratum background","two, per-run background",window,53.0,53.75,49.225,60.0
+"two components, stratum background","two, per-run background",returns,4251.0,4259.5773,4181.4477,4328.6946
+"two components, stratum background","one, stratum background",p1,0.3063,0.3225,0.3149,0.3289
+"two components, stratum background","one, stratum background",med1,7.1931,7.4759,7.3749,7.5826
+"two components, stratum background","one, stratum background",s1,0.2916,0.3291,0.3153,0.3414
+"two components, stratum background","one, stratum background",a,0.8983,1.1298,0.9566,1.27
+"two components, stratum background","one, stratum background",b,1277.5227,1154.1414,893.255,1301.0352
+"two components, stratum background","one, stratum background",window,53.0,17.5,17.0,18.5
+"two components, stratum background","one, stratum background",returns,4251.0,3744.7147,3663.5242,3821.7531
+"two components, stratum background","two, stratum background",p1,0.3063,0.3056,0.2984,0.3124
+"two components, stratum background","two, stratum background",p2,0.0685,0.0699,0.062,0.0761
+"two components, stratum background","two, stratum background",med1,7.1931,7.2052,7.1099,7.2881
+"two components, stratum background","two, stratum background",med2,27.1203,27.2425,25.7432,29.3357
+"two components, stratum background","two, stratum background",s1,0.2916,0.2927,0.2854,0.3002
+"two components, stratum background","two, stratum background",s2,0.5257,0.5226,0.4714,0.5875
+"two components, stratum background","two, stratum background",a,0.8983,0.9574,0.8484,1.0428
+"two components, stratum background","two, stratum background",b,1277.5227,1373.9715,1130.3165,1552.1848
+"two components, stratum background","two, stratum background",window,53.0,53.0,51.0,58.775
+"two components, stratum background","two, stratum background",returns,4251.0,4231.7416,4155.0764,4306.9167
+"two components, stratum background",rate-based,window,53.0,52.5,47.5,60.0
+"two components, stratum background","two against one, per-run background",dAIC,,409.0641,340.8476,470.5017
+"two components, stratum background","two against one, per-run background",share of replicates with dAIC > 0,,1.0,,
+"two components, stratum background","two against one, per-run background",share of replicates with dAIC > 10,,1.0,,
+"two components, stratum background","two against one, stratum background",dAIC,,826.5345,707.3714,945.0322
+"two components, stratum background","two against one, stratum background",share of replicates with dAIC > 0,,1.0,,
+"two components, stratum background","two against one, stratum background",share of replicates with dAIC > 10,,1.0,,
+"one component, stratum background","one, per-run background",p1,0.3184,0.3175,0.3105,0.3282
+"one component, stratum background","one, per-run background",med1,7.4005,7.3917,7.3415,7.4647
+"one component, stratum background","one, per-run background",s1,0.3173,0.3166,0.31,0.3249
+"one component, stratum background","one, per-run background",a,0.7958,0.7916,0.6691,1.0325
+"one component, stratum background","one, per-run background",b,840.1519,826.5038,672.4759,1122.8994
+"one component, stratum background","one, per-run background",window,17.0,17.0,16.5,17.5
+"one component, stratum background","one, per-run background",returns,3703.5,3703.0977,3614.4461,3829.4977
+"one component, stratum background","two, per-run background",p1,0.3184,0.3166,0.3008,0.3259
+"one component, stratum background","two, per-run background",p2,,0.004,0.0014,0.0249
+"one component, stratum background","two, per-run background",med1,7.4005,7.3842,7.2398,7.464
+"one component, stratum background","two, per-run background",med2,,17.3883,10.8597,120.0
+"one component, stratum background","two, per-run background",s1,0.3173,0.3148,0.3031,0.3229
+"one component, stratum background","two, per-run background",s2,,0.1879,0.1,1.0
+"one component, stratum background","two, per-run background",a,0.7958,0.8273,0.6853,1.073
+"one component, stratum background","two, per-run background",b,840.1519,901.8863,693.7539,1304.0934
+"one component, stratum background","two, per-run background",window,17.0,17.25,16.725,18.275
+"one component, stratum background","two, per-run background",returns,3703.5,3731.6994,3641.8061,3869.4193
+"one component, stratum background","one, stratum background",p1,0.3184,0.3175,0.3104,0.3279
+"one component, stratum background","one, stratum background",med1,7.4005,7.3907,7.3438,7.4654
+"one component, stratum background","one, stratum background",s1,0.3173,0.3162,0.3105,0.325
+"one component, stratum background","one, stratum background",a,0.7958,0.8249,0.7654,0.9386
+"one component, stratum background","one, stratum background",b,840.1519,884.9577,774.3335,1025.9261
+"one component, stratum background","one, stratum background",window,17.0,17.0,17.0,17.5
+"one component, stratum background","one, stratum background",returns,3703.5,3693.7879,3606.639,3819.9446
+"one component, stratum background","two, stratum background",p1,0.3184,0.3158,0.2995,0.3251
+"one component, stratum background","two, stratum background",p2,,0.0026,0.0003,0.0185
+"one component, stratum background","two, stratum background",med1,7.4005,7.3825,7.2242,7.4612
+"one component, stratum background","two, stratum background",med2,,15.1816,10.8405,118.6978
+"one component, stratum background","two, stratum background",s1,0.3173,0.3138,0.3041,0.3231
+"one component, stratum background","two, stratum background",s2,,0.1318,0.1,1.0
+"one component, stratum background","two, stratum background",a,0.7958,0.8206,0.7614,0.9364
+"one component, stratum background","two, stratum background",b,840.1519,886.0216,774.1379,1025.5119
+"one component, stratum background","two, stratum background",window,17.0,17.0,16.5,18.0
+"one component, stratum background","two, stratum background",returns,3703.5,3700.6217,3622.2198,3829.4377
+"one component, stratum background",rate-based,window,17.0,20.0,17.5,20.0
+"one component, stratum background","two against one, per-run background",dAIC,,-2.918,-5.7116,3.3479
+"one component, stratum background","two against one, per-run background",share of replicates with dAIC > 0,,0.26,,
+"one component, stratum background","two against one, per-run background",share of replicates with dAIC > 10,,0.0,,
+"one component, stratum background","two against one, stratum background",dAIC,,-3.4695,-5.9819,2.7237
+"one component, stratum background","two against one, stratum background",share of replicates with dAIC > 0,,0.2,,
+"one component, stratum background","two against one, stratum background",share of replicates with dAIC > 10,,0.0,,

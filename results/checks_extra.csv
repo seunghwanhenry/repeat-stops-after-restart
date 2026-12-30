@@ -1,0 +1,35 @@
+unit,quantity,value,lo,hi
+s_1,ratio without the factor 1/n,5.3855,4.7013,6.18
+s_1,quotient without / with the factor 1/n,1.0111,0.9448,1.0856
+s_1,share of events with 2 or more stops,0.2012,,
+s_1,share of events with 3 or more stops,0.0378,,
+s_1,gain % if any alarm is joined,30.2424,,
+s_1,"gain % at W (lo, hi: at the limits of W)",26.4501,26.4501,26.4501
+s_2,ratio without the factor 1/n,5.7948,4.9911,6.8348
+s_2,quotient without / with the factor 1/n,0.9749,0.8876,1.0779
+s_2,share of events with 2 or more stops,0.2333,,
+s_2,share of events with 3 or more stops,0.0869,,
+s_2,gain % if any alarm is joined,50.1947,,
+s_2,"gain % at W (lo, hi: at the limits of W)",36.2609,33.7622,36.4966
+s_3,ratio without the factor 1/n,1.9992,1.4482,2.9259
+s_3,quotient without / with the factor 1/n,0.6084,0.5097,0.7297
+s_3,share of events with 2 or more stops,0.0711,,
+s_3,share of events with 3 or more stops,0.0097,,
+s_3,gain % if any alarm is joined,9.1608,,
+s_3,"gain % at W (lo, hi: at the limits of W)",8.4329,8.1025,8.6745
+s_4,ratio without the factor 1/n,4.047,3.2913,4.9401
+s_4,quotient without / with the factor 1/n,1.0333,0.9276,1.149
+s_4,share of events with 2 or more stops,0.1328,,
+s_4,share of events with 3 or more stops,0.0462,,
+s_4,gain % if any alarm is joined,32.6694,,
+s_4,"gain % at W (lo, hi: at the limits of W)",22.1635,20.5735,23.9978
+s_5,ratio without the factor 1/n,2.96,2.4841,3.52
+s_5,quotient without / with the factor 1/n,0.8763,0.8053,0.9497
+s_5,share of events with 2 or more stops,0.0901,,
+s_5,share of events with 3 or more stops,0.0127,,
+s_5,gain % if any alarm is joined,14.2064,,
+s_5,"gain % at W (lo, hi: at the limits of W)",10.7478,10.2761,11.4474
+s_1,"A_066 share that holds: all runs, those cut short count as held",0.3569,,
+s_1,A_066 share that holds: runs cut short within W treated as censored (Kaplan-Meier),0.2585,,
+s_1,A_066 share that holds: runs that ended in another machine state within W left out,0.2263,,
+s_1,A_066 share that holds: runs that ended in another machine state or in another alarm within W left out,0.2104,,

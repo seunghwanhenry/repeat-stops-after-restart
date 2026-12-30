@@ -1,0 +1,49 @@
+unit,alarm,pairs,ratio,lo,hi
+s_1,same,all pairs,5.3264,4.8631,5.8246
+s_1,same,neighbours,6.5606,5.927,7.2795
+s_1,same,2-4 apart,4.5312,4.1599,4.9364
+s_1,same,5 or more apart,5.3975,4.8836,5.9497
+s_2,same,all pairs,5.9441,5.2673,6.7087
+s_2,same,neighbours,6.1004,4.9684,7.4859
+s_2,same,2-4 apart,5.6531,4.8626,6.5846
+s_2,same,5 or more apart,6.053,5.2474,6.9927
+s_3,same,all pairs,3.286,2.5722,4.2708
+s_3,same,neighbours,4.9152,3.8806,6.2433
+s_3,same,2-4 apart,4.1839,3.2279,5.4308
+s_3,same,5 or more apart,2.3593,1.7908,3.2866
+s_4,same,all pairs,3.9166,3.3567,4.5321
+s_4,same,neighbours,4.0094,3.198,4.8388
+s_4,same,2-4 apart,3.5573,3.0246,4.1666
+s_4,same,5 or more apart,4.0581,3.3451,4.8462
+s_5,same,all pairs,3.3778,2.9341,3.8821
+s_5,same,neighbours,4.4354,3.7624,5.2125
+s_5,same,2-4 apart,3.6061,3.1184,4.1341
+s_5,same,5 or more apart,3.1527,2.6848,3.6832
+all,same,all pairs,4.6304,4.3482,4.93
+all,same,neighbours,5.4324,5.0661,5.812
+all,same,2-4 apart,4.2359,3.9794,4.4845
+all,same,5 or more apart,4.6382,4.3028,4.9831
+s_1,other,all pairs,1.0984,0.909,1.3005
+s_1,other,neighbours,1.2048,0.8995,1.5882
+s_1,other,2-4 apart,1.3299,1.0245,1.6617
+s_1,other,5 or more apart,0.9715,0.7576,1.1882
+s_2,other,all pairs,1.3189,1.109,1.5269
+s_2,other,neighbours,1.3169,1.0036,1.6581
+s_2,other,2-4 apart,1.3808,1.0921,1.6996
+s_2,other,5 or more apart,1.2626,0.9791,1.5719
+s_3,other,all pairs,0.7976,0.4943,1.1721
+s_3,other,neighbours,0.8825,0.4278,1.4928
+s_3,other,2-4 apart,0.7385,0.4047,1.1674
+s_3,other,5 or more apart,0.7909,0.4024,1.274
+s_4,other,all pairs,2.9634,2.5163,3.4726
+s_4,other,neighbours,2.4324,1.923,3.0459
+s_4,other,2-4 apart,2.8298,2.2969,3.4109
+s_4,other,5 or more apart,3.4644,2.8187,4.2205
+s_5,other,all pairs,2.0592,1.6966,2.4843
+s_5,other,neighbours,2.458,1.8263,3.2878
+s_5,other,2-4 apart,2.1426,1.6877,2.695
+s_5,other,5 or more apart,1.8711,1.4871,2.3106
+all,other,all pairs,1.6501,1.5075,1.789
+all,other,neighbours,1.6398,1.4289,1.866
+all,other,2-4 apart,1.7559,1.5653,1.9453
+all,other,5 or more apart,1.5906,1.4184,1.7662

@@ -1,0 +1,13 @@
+simulation,setting,quantity,median,p5,p95
+a,about 4 runs per stratum (days of 0.44 h),corrected ratio,5.0064,4.7069,5.2712
+a,about 4 runs per stratum (days of 0.44 h),ordinary ratio,4.1863,3.9736,4.395
+a,about 4 runs per stratum (days of 0.44 h),runs per stratum,3.9384,3.8482,4.0577
+a,about 8 runs per stratum (days of 1.05 h),corrected ratio,5.0097,4.8156,5.1729
+a,about 8 runs per stratum (days of 1.05 h),ordinary ratio,4.6099,4.437,4.7843
+a,about 8 runs per stratum (days of 1.05 h),runs per stratum,7.9676,7.7252,8.212
+a,about 16 runs per stratum (days of 2.3 h),corrected ratio,4.9953,4.8693,5.1246
+a,about 16 runs per stratum (days of 2.3 h),ordinary ratio,4.8064,4.7045,4.9252
+a,about 16 runs per stratum (days of 2.3 h),runs per stratum,16.2168,15.7175,16.8158
+a,about 54 runs per stratum (days of 8.0 h),corrected ratio,4.997,4.9258,5.0727
+a,about 54 runs per stratum (days of 8.0 h),ordinary ratio,4.9423,4.8657,5.0111
+a,about 54 runs per stratum (days of 8.0 h),runs per stratum,54.0092,52.4023,55.5172

@@ -1,0 +1,7 @@
+scenario,quantity,median,p5,p95
+"no return, rates change every 15 min","ratio 10-30 s, corrected, day strata",1.1511,1.022,1.2688
+"no return, rates change every 15 min","ratio 0-60 s, corrected, day strata",1.1478,1.0702,1.2285
+"no return, rates change every 15 min","ratio 10-30 s, corrected, strata of 15 min",1.1617,1.0185,1.2817
+"no return, rates change every 15 min",estimated window (s),0.0,0.0,0.0
+"no return, rates change every 15 min",runs per stratum,6.8833,6.7022,7.0816
+"no return, rates change every 15 min",share of logs with a window above 0,0.0,,

@@ -1,0 +1,9 @@
+raw_data.csv
+hourly_data.csv
+cache/
+out/
+__pycache__/
+*.pyc
+figures/*.drawio
+figures/*.pdf
+figures/*.png

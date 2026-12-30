@@ -1,0 +1,57 @@
+simulation,setting,quantity,median,p5,p95
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 1 day",corrected ratio,3.0581,2.9665,3.1834
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 1 day",window (s),67.5,62.5,75.0
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 1 day",left edge of the peak bin (s),0.0,0.0,7.5
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 1 day",ratio at 5-10 s over 0-5 s,0.9741,0.9058,1.0477
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 1 day",ratio at 30-60 s over 5-10 s,0.7519,0.7129,0.8038
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 1 day",share of logs with a window above 0,1.0,,
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 1 day",share of logs whose peak bin begins at 5 s or later,0.255,,
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 4 h",corrected ratio,2.8469,2.7506,2.9735
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 4 h",window (s),62.5,57.5,70.0
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 4 h",left edge of the peak bin (s),0.0,0.0,7.5
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 4 h",ratio at 5-10 s over 0-5 s,0.9759,0.9052,1.0577
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 4 h",ratio at 30-60 s over 5-10 s,0.7658,0.7208,0.8175
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 4 h",share of logs with a window above 0,1.0,,
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 4 h",share of logs whose peak bin begins at 5 s or later,0.265,,
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 1 h",corrected ratio,2.198,2.1151,2.307
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 1 h",window (s),35.0,27.5,45.0
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 1 h",left edge of the peak bin (s),2.5,0.0,12.5
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 1 h",ratio at 5-10 s over 0-5 s,0.9809,0.9185,1.0637
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 1 h",ratio at 30-60 s over 5-10 s,0.8199,0.7697,0.8743
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 1 h",share of logs with a window above 0,1.0,,
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 1 h",share of logs whose peak bin begins at 5 s or later,0.38,,
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 30 min",corrected ratio,1.9187,1.8302,2.0049
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 30 min",window (s),10.0,0.0,22.5
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 30 min",left edge of the peak bin (s),2.5,0.0,17.5
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 30 min",ratio at 5-10 s over 0-5 s,0.9876,0.9105,1.0765
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 30 min",ratio at 30-60 s over 5-10 s,0.8484,0.7976,0.9082
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 30 min",share of logs with a window above 0,0.87,,
+b,"bad spells of 10 min on average, 100 min apart on average; strata of 30 min",share of logs whose peak bin begins at 5 s or later,0.45,,
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 1 day",corrected ratio,3.7642,3.5674,3.9436
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 1 day",window (s),67.5,60.0,75.0
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 1 day",left edge of the peak bin (s),0.0,0.0,5.0
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 1 day",ratio at 5-10 s over 0-5 s,0.9466,0.84,1.0524
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 1 day",ratio at 30-60 s over 5-10 s,0.6207,0.5714,0.6714
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 1 day",share of logs with a window above 0,1.0,,
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 1 day",share of logs whose peak bin begins at 5 s or later,0.15,,
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 4 h",corrected ratio,3.6059,3.431,3.7884
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 4 h",window (s),65.0,57.5,72.5
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 4 h",left edge of the peak bin (s),0.0,0.0,5.0
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 4 h",ratio at 5-10 s over 0-5 s,0.9491,0.8366,1.0564
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 4 h",ratio at 30-60 s over 5-10 s,0.6265,0.5768,0.6829
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 4 h",share of logs with a window above 0,1.0,,
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 4 h",share of logs whose peak bin begins at 5 s or later,0.15,,
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 1 h",corrected ratio,3.0701,2.9217,3.2254
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 1 h",window (s),55.0,47.5,62.5
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 1 h",left edge of the peak bin (s),0.0,0.0,7.5
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 1 h",ratio at 5-10 s over 0-5 s,0.9511,0.8478,1.066
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 1 h",ratio at 30-60 s over 5-10 s,0.6557,0.5989,0.7156
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 1 h",share of logs with a window above 0,1.0,,
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 1 h",share of logs whose peak bin begins at 5 s or later,0.205,,
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 30 min",corrected ratio,2.8032,2.6552,2.9475
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 30 min",window (s),50.0,42.5,57.5
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 30 min",left edge of the peak bin (s),0.0,0.0,7.5
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 30 min",ratio at 5-10 s over 0-5 s,0.9571,0.8459,1.0746
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 30 min",ratio at 30-60 s over 5-10 s,0.6778,0.6145,0.7488
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 30 min",share of logs with a window above 0,1.0,,
+b,"bad spells of 3 min on average, 60 min apart on average; strata of 30 min",share of logs whose peak bin begins at 5 s or later,0.24,,

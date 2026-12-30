@@ -1,0 +1,53 @@
+unit,direction,treatment,n_links,n_groups,largest_group,ratio_same_10_30,ratio_same_10_30_lo,ratio_same_10_30_hi,ratio_same_0_30,ratio_same_0_30_lo,ratio_same_0_30_hi,ratio_other_10_30,ratio_other_10_30_lo,ratio_other_10_30_hi,ratio_other_0_30,ratio_other_0_30_lo,ratio_other_0_30_hi,window_s,window_lo,window_hi,window_other_s,other_stops_0_30,joined_stops_in_window
+s_1,"found on first half, applied to second",separate alarms,2.0,1.0,3.0,4.7344,4.0746,5.4595,6.1231,5.4685,6.848,1.2226,0.9496,1.5015,1.4706,1.1976,1.7624,22.5,22.5,22.5,10.0,494.0,3843.0
+s_1,"found on first half, applied to second",linked pairs count as same,2.0,1.0,3.0,4.7227,4.0746,5.4442,6.1898,5.5382,6.9106,1.1782,0.9061,1.4578,1.111,0.8874,1.3403,22.5,22.5,22.5,0.0,272.0,4062.0
+s_1,"found on first half, applied to second",groups count as same,2.0,1.0,3.0,4.7222,4.0745,5.4425,6.1883,5.5382,6.9079,1.1748,0.9004,1.4523,1.1093,0.8855,1.339,22.5,22.5,22.5,0.0,270.0,4063.0
+s_1,"found on first half, applied to second",random links (median of 100),2.0,,,,,,,,,1.3719,1.1847,1.5113,,,,,,,,,
+s_1,"found on second half, applied to first",separate alarms,2.0,1.0,3.0,5.9836,5.3469,6.6923,7.0518,6.4505,7.7004,0.9264,0.6884,1.2102,1.0553,0.83,1.3207,22.5,22.5,22.5,0.0,311.0,2979.0
+s_1,"found on second half, applied to first",linked pairs count as same,2.0,1.0,3.0,5.9193,5.2826,6.6231,7.0221,6.4168,7.6703,0.9114,0.662,1.1875,0.8232,0.6269,1.0554,22.5,22.5,22.5,0.0,153.0,3137.0
+s_1,"found on second half, applied to first",groups count as same,2.0,1.0,3.0,5.9184,5.2825,6.6227,7.0209,6.4175,7.6687,0.9096,0.6596,1.1889,0.8207,0.6247,1.0537,22.5,22.5,22.5,0.0,150.0,3140.0
+s_1,"found on second half, applied to first",random links (median of 100),2.0,,,,,,,,,0.9908,0.9058,1.1532,,,,,,,,,
+s_2,"found on first half, applied to second",separate alarms,1.0,1.0,2.0,6.2566,5.4559,7.2752,16.2628,14.1852,18.7924,1.3982,1.1287,1.722,1.3398,1.1273,1.5977,55.0,32.5,60.0,15.0,376.0,2560.0
+s_2,"found on first half, applied to second",linked pairs count as same,1.0,1.0,2.0,6.1332,5.3655,7.1141,15.8891,13.8494,18.3718,1.368,1.0842,1.7009,1.2755,1.0656,1.53,55.0,32.5,60.0,40.0,334.0,2606.0
+s_2,"found on first half, applied to second",groups count as same,1.0,1.0,2.0,6.1332,5.3655,7.1141,15.8891,13.8494,18.3718,1.368,1.0842,1.7009,1.2755,1.0656,1.53,55.0,32.5,60.0,40.0,334.0,2606.0
+s_2,"found on first half, applied to second",random links (median of 100),1.0,,,,,,,,,1.3982,1.3305,1.4679,,,,,,,,,
+s_2,"found on second half, applied to first",separate alarms,4.0,1.0,3.0,5.5255,4.525,6.7012,17.5604,14.9172,20.8021,1.2035,0.9178,1.5031,1.347,1.076,1.6644,55.0,37.5,62.5,42.5,345.0,2060.0
+s_2,"found on second half, applied to first",linked pairs count as same,4.0,1.0,3.0,5.1078,4.2066,6.1844,15.7254,13.3317,18.6266,1.0322,0.7686,1.3051,0.9623,0.741,1.2091,52.5,35.0,57.5,42.5,213.0,2198.0
+s_2,"found on second half, applied to first",groups count as same,4.0,1.0,3.0,5.1078,4.2066,6.1844,15.7254,13.3317,18.6266,1.0322,0.7686,1.3051,0.9623,0.741,1.2091,52.5,35.0,57.5,42.5,213.0,2198.0
+s_2,"found on second half, applied to first",random links (median of 100),4.0,,,,,,,,,1.2413,1.1111,1.3508,,,,,,,,,
+s_3,"found on first half, applied to second",separate alarms,0.0,0.0,0.0,4.0936,2.9651,5.8427,7.104,5.3838,9.8116,0.8875,0.3321,1.703,0.8055,0.3488,1.4702,22.5,20.0,35.0,0.0,23.0,296.0
+s_3,"found on first half, applied to second",linked pairs count as same,0.0,0.0,0.0,4.0936,2.9651,5.8427,7.104,5.3838,9.8116,0.8875,0.3321,1.703,0.8055,0.3488,1.4702,22.5,20.0,35.0,0.0,23.0,296.0
+s_3,"found on first half, applied to second",groups count as same,0.0,0.0,0.0,4.0936,2.9651,5.8427,7.104,5.3838,9.8116,0.8875,0.3321,1.703,0.8055,0.3488,1.4702,22.5,20.0,35.0,0.0,23.0,296.0
+s_3,"found on first half, applied to second",random links (median of 100),0.0,,,,,,,,,0.8875,0.8875,0.8875,,,,,,,,,
+s_3,"found on second half, applied to first",separate alarms,0.0,0.0,0.0,2.8889,2.0569,4.2352,4.2814,3.1924,6.0984,0.757,0.3857,1.1695,0.7232,0.3946,1.0662,25.0,20.0,27.5,0.0,37.0,321.0
+s_3,"found on second half, applied to first",linked pairs count as same,0.0,0.0,0.0,2.8889,2.0569,4.2352,4.2814,3.1924,6.0984,0.757,0.3857,1.1695,0.7232,0.3946,1.0662,25.0,20.0,27.5,0.0,37.0,321.0
+s_3,"found on second half, applied to first",groups count as same,0.0,0.0,0.0,2.8889,2.0569,4.2352,4.2814,3.1924,6.0984,0.757,0.3857,1.1695,0.7232,0.3946,1.0662,25.0,20.0,27.5,0.0,37.0,321.0
+s_3,"found on second half, applied to first",random links (median of 100),0.0,,,,,,,,,0.757,0.757,0.757,,,,,,,,,
+s_4,"found on first half, applied to second",separate alarms,16.0,1.0,8.0,3.9966,3.2171,5.0115,5.5095,4.518,6.8759,2.9194,2.3336,3.6311,3.3211,2.7577,3.9735,40.0,27.5,47.5,25.0,547.0,1695.0
+s_4,"found on first half, applied to second",linked pairs count as same,16.0,1.0,8.0,4.2158,3.4823,5.1538,5.5998,4.7078,6.7376,1.6318,1.1364,2.2663,1.6736,1.2739,2.2038,40.0,27.5,50.0,17.5,171.0,2101.0
+s_4,"found on first half, applied to second",groups count as same,16.0,1.0,8.0,4.2267,3.4547,5.2189,5.5329,4.5953,6.7371,1.1656,0.7498,1.6827,1.3036,0.9355,1.735,40.0,27.5,47.5,7.5,123.0,2153.0
+s_4,"found on first half, applied to second",random links (median of 100),16.0,,,,,,,,,3.1559,2.9752,3.4719,,,,,,,,,
+s_4,"found on second half, applied to first",separate alarms,9.0,1.0,7.0,3.8354,3.1481,4.7268,6.5354,5.2806,8.0958,3.0172,2.3892,3.6938,3.789,3.1441,4.5164,35.0,25.0,50.0,25.0,549.0,1607.0
+s_4,"found on second half, applied to first",linked pairs count as same,9.0,1.0,7.0,3.8283,3.1858,4.5893,6.3008,5.2313,7.6369,2.4669,1.8414,3.1069,2.684,2.1738,3.2849,37.5,25.0,47.5,20.0,234.0,1982.0
+s_4,"found on second half, applied to first",groups count as same,9.0,1.0,7.0,3.9061,3.2818,4.6515,6.233,5.1964,7.5244,1.4974,0.9917,2.0822,1.6558,1.2097,2.1769,35.0,27.5,47.5,45.0,133.0,2038.0
+s_4,"found on second half, applied to first",random links (median of 100),9.0,,,,,,,,,3.0354,2.8571,3.1771,,,,,,,,,
+s_5,"found on first half, applied to second",separate alarms,3.0,2.0,3.0,1.7004,1.4257,2.0245,2.2404,1.9367,2.6258,2.9638,2.2137,3.891,3.5072,2.7408,4.4795,17.5,12.5,20.0,32.5,232.0,465.0
+s_5,"found on first half, applied to second",linked pairs count as same,3.0,2.0,3.0,1.8509,1.5394,2.2141,2.5443,2.1867,3.0058,2.2422,1.5617,3.1844,1.8786,1.3541,2.5304,17.5,15.0,22.5,17.5,99.0,581.0
+s_5,"found on first half, applied to second",groups count as same,3.0,2.0,3.0,1.8413,1.5333,2.1994,2.532,2.1798,2.9848,2.3186,1.63,3.2697,1.9339,1.4018,2.6076,17.5,15.0,22.5,32.5,97.0,583.0
+s_5,"found on first half, applied to second",random links (median of 100),3.0,,,,,,,,,4.0381,3.1669,4.356,,,,,,,,,
+s_5,"found on second half, applied to first",separate alarms,6.0,1.0,5.0,5.9545,5.0657,7.0671,6.5506,5.6795,7.6145,1.5404,1.1865,1.9347,2.0388,1.6783,2.4517,35.0,32.5,40.0,15.0,217.0,1071.0
+s_5,"found on second half, applied to first",linked pairs count as same,6.0,1.0,5.0,5.2871,4.5554,6.2004,5.9942,5.243,6.8847,1.4077,0.9582,1.9523,1.4117,1.0497,1.8417,35.0,30.0,37.5,15.0,100.0,1192.0
+s_5,"found on second half, applied to first",groups count as same,6.0,1.0,5.0,4.5651,3.973,5.2861,5.1441,4.5554,5.8355,2.8494,1.4794,4.7489,2.9423,1.8242,4.5474,35.0,30.0,37.5,25.0,70.0,1229.0
+s_5,"found on second half, applied to first",random links (median of 100),6.0,,,,,,,,,2.7892,1.6377,3.4588,,,,,,,,,
+s_1,"found on the other machines, applied to all days",separate alarms,3.0,1.0,4.0,5.3264,4.8652,5.8199,6.5637,6.1116,7.0429,1.0984,0.9147,1.2996,1.2972,1.1234,1.5023,22.5,22.5,22.5,7.5,805.0,
+s_1,"found on the other machines, applied to all days",groups count as same,3.0,1.0,4.0,5.2882,4.8343,5.7608,6.5794,6.1389,7.0426,1.0597,0.8746,1.2696,0.9852,0.8314,1.1585,22.5,22.5,22.5,0.0,344.0,
+s_2,"found on the other machines, applied to all days",separate alarms,3.0,1.0,4.0,5.9441,5.2885,6.6714,16.8107,15.1651,18.8181,1.3189,1.1065,1.5335,1.3428,1.1755,1.5279,55.0,37.5,57.5,12.5,721.0,
+s_2,"found on the other machines, applied to all days",groups count as same,3.0,1.0,4.0,5.5485,4.9461,6.2079,14.9809,13.4748,16.7965,1.045,0.8589,1.2456,0.9053,0.7684,1.0592,52.5,35.0,55.0,42.5,363.0,
+s_3,"found on the other machines, applied to all days",separate alarms,3.0,1.0,4.0,3.286,2.552,4.2832,5.2188,4.1811,6.6407,0.7976,0.4741,1.1825,0.7489,0.4842,1.0544,22.5,20.0,25.0,0.0,60.0,
+s_3,"found on the other machines, applied to all days",groups count as same,3.0,1.0,4.0,3.286,2.552,4.2832,5.2236,4.1884,6.643,0.7976,0.4741,1.1825,0.7372,0.4707,1.0364,22.5,20.0,25.0,0.0,50.0,
+s_4,"found on the other machines, applied to all days",separate alarms,3.0,1.0,4.0,3.9166,3.3248,4.5479,6.0179,5.1412,7.0153,2.9634,2.5236,3.4747,3.5343,3.0894,4.0357,37.5,30.0,47.5,25.0,1096.0,
+s_4,"found on the other machines, applied to all days",groups count as same,3.0,1.0,4.0,4.0762,3.5314,4.6743,5.92,5.178,6.7689,2.0967,1.6577,2.608,2.6497,2.1846,3.1833,40.0,30.0,47.5,17.5,562.0,
+s_5,"found on the other machines, applied to all days",separate alarms,3.0,1.0,4.0,3.3778,2.9622,3.8843,3.9742,3.5326,4.488,2.0592,1.6854,2.4847,2.5706,2.2168,2.9888,27.5,25.0,32.5,17.5,449.0,
+s_5,"found on the other machines, applied to all days",groups count as same,3.0,1.0,4.0,3.43,3.0154,3.919,4.2167,3.7633,4.7385,1.6437,1.2935,2.044,1.4163,1.1629,1.7235,27.5,25.0,32.5,15.0,187.0,
+all,"found on the other machines, applied to all days",separate alarms,,,,4.6304,4.3368,4.9295,6.6083,6.2667,6.9648,1.6501,1.5138,1.795,1.9183,1.7947,2.0584,,,,,,
+all,"found on the other machines, applied to all days",groups count as same,,,,4.6072,4.3282,4.9002,6.5854,6.2549,6.9279,1.29,1.1676,1.42,1.2714,1.1697,1.3852,,,,,,
